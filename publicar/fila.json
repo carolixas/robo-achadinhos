@@ -483,7 +483,7 @@
     "tipo": "reels",
     "tema": "presentinhos até R$ 50 da Amazon",
     "quando": "2026-11-28T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "pra quem já quer adiantar o amigo secreto 🎁\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-11-28-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-11-28-reels-b/capa.jpg",
@@ -531,6 +531,10 @@
         "loja": "Amazon",
         "link": "https://amzn.to/3V2nBpw"
       }
-    ]
+    ],
+    "teste_reels": true,
+    "media_id": "17987449248105292",
+    "link": "https://www.instagram.com/reel/DgTcrjKOdA3/",
+    "publicado_em": "2026-11-28T20:35-03:00"
   }
 ]
