@@ -1,0 +1,75 @@
+{
+ "titulo": [
+  "cantinho dos gatos",
+  "do mercado livre :)"
+ ],
+ "capa": {
+  "imagem": "arranh1.jpg",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ "itens": [
+  {
+   "imagem": "nuvem1.jpg",
+   "nome": "caminha nuvem",
+   "detalhe": "macia",
+   "preco": "R$ 50",
+   "nota": "4,8",
+   "vendas": "+5 mil vendidos",
+   "loja": "Mercado Livre",
+   "miniatura": "nuvem1.jpg"
+  },
+  {
+   "imagem": "janela1.jpg",
+   "nome": "cama de janela",
+   "detalhe": "com ventosas",
+   "preco": "R$ 40",
+   "nota": "4,6",
+   "vendas": "+5 mil vendidos",
+   "loja": "Mercado Livre",
+   "miniatura": "janela1.jpg"
+  },
+  {
+   "imagem": "arranh3.jpg",
+   "nome": "arranhador",
+   "detalhe": "de papelão",
+   "preco": "R$ 22",
+   "nota": "4,7",
+   "vendas": "+10 mil vendidos",
+   "loja": "Mercado Livre",
+   "miniatura": "arranh3.jpg"
+  },
+  {
+   "imagem": "comed3.jpg",
+   "nome": "comedouro elevado",
+   "detalhe": "de orelhinha",
+   "preco": "R$ 19",
+   "nota": "4,9",
+   "vendas": "+10 mil vendidos",
+   "loja": "Mercado Livre",
+   "miniatura": "comed3.jpg"
+  },
+  {
+   "imagem": "donut1.jpg",
+   "nome": "toca donut",
+   "detalhe": "de feltro",
+   "preco": "R$ 79",
+   "nota": "4,8",
+   "vendas": "+1000 vendidos",
+   "loja": "Mercado Livre",
+   "miniatura": "donut1.jpg"
+  },
+  {
+   "imagem": "racao1.jpg",
+   "nome": "porta-ração",
+   "detalhe": "hermético",
+   "preco": "R$ 26",
+   "nota": "4,8",
+   "vendas": "+5 mil vendidos",
+   "loja": "Mercado Livre",
+   "miniatura": "racao1.jpg"
+  }
+ ],
+ "musica": "../../../../prod/musicas/lofi-chill.m4a",
+ "saida": "reels.mp4"
+}

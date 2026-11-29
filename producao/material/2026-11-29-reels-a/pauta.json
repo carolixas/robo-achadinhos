@@ -1,0 +1,73 @@
+{
+ "titulo": [
+  "parede bonita",
+  "da shopee :)"
+ ],
+ "capa": {
+  "imagem": "s44267721436.jpg",
+  "fx": 0.5,
+  "fy": 0.45
+ },
+ "itens": [
+  {
+   "imagem": "s23197497872.jpg",
+   "nome": "prateleiras",
+   "detalhe": "madeira maciça · kit 2",
+   "preco": "R$ 23",
+   "nota": "4,9",
+   "vendas": "1 mil vendidos",
+   "loja": "Shopee",
+   "a_partir": true,
+   "miniatura": "s23197497872.jpg"
+  },
+  {
+   "imagem": "s44267721436.jpg",
+   "zoom": 1.35,
+   "fx": 0.45,
+   "fy": 0.4,
+   "nome": "espelho oval",
+   "detalhe": "com moldura",
+   "preco": "R$ 56",
+   "nota": "4,7",
+   "vendas": "900 vendidos",
+   "loja": "Shopee",
+   "a_partir": true,
+   "miniatura": "s44267721436.jpg"
+  },
+  {
+   "imagem": "s58217861096.jpg",
+   "nome": "quadros decorativos",
+   "detalhe": "kit 3",
+   "preco": "R$ 24",
+   "nota": "4,7",
+   "vendas": "1 mil vendidos",
+   "loja": "Shopee",
+   "a_partir": true,
+   "miniatura": "s58217861096.jpg"
+  },
+  {
+   "imagem": "s58262975176.jpg",
+   "nome": "quadro que esconde",
+   "detalhe": "a caixa de luz",
+   "preco": "R$ 99",
+   "nota": "4,8",
+   "vendas": "320 vendidos",
+   "loja": "Shopee",
+   "a_partir": true,
+   "miniatura": "s58262975176.jpg"
+  },
+  {
+   "imagem": "s58212774036.jpg",
+   "nome": "quadros botânicos",
+   "detalhe": "kit 3",
+   "preco": "R$ 27",
+   "nota": "4,7",
+   "vendas": "580 vendidos",
+   "loja": "Shopee",
+   "a_partir": true,
+   "miniatura": "s58212774036.jpg"
+  }
+ ],
+ "musica": "../../../../prod/musicas/cute-lofi.m4a",
+ "saida": "reels.mp4"
+}

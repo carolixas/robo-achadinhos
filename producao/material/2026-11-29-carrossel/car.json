@@ -1,0 +1,50 @@
+{
+ "titulo": [
+  "lavanderia bonita",
+  "da amazon :)"
+ ],
+ "capa": {
+  "imagem": "cesto125.jpg",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ "itens": [
+  {
+   "imagem": "disp3.jpg",
+   "nome": "dispenser",
+   "detalhe": "pra sabão líquido",
+   "preco": "R$ 34"
+  },
+  {
+   "imagem": "sabao2.jpg",
+   "nome": "porta sabão em pó",
+   "detalhe": "com dosador",
+   "preco": "R$ 27"
+  },
+  {
+   "imagem": "cesto124.jpg",
+   "nome": "cesto organizador",
+   "detalhe": "12 litros",
+   "preco": "R$ 38"
+  },
+  {
+   "imagem": "cesto164.jpg",
+   "nome": "cesto com abertura",
+   "detalhe": "frontal",
+   "preco": "R$ 46"
+  },
+  {
+   "imagem": "varal2.jpg",
+   "nome": "varal de chão",
+   "detalhe": "com abas",
+   "preco": "R$ 98"
+  },
+  {
+   "imagem": "prend2c.jpg",
+   "nome": "prendedores",
+   "detalhe": "de madeira",
+   "preco": "R$ 9"
+  }
+ ],
+ "saida": "slides"
+}
