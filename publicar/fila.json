@@ -599,7 +599,7 @@
     "tipo": "carrossel",
     "tema": "lavanderia bonita da Amazon",
     "quando": "2026-11-29T18:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "lavanderia organizada também pode ser bonita 🧺\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "imagens": [
       "https://carolixas.github.io/robo-achadinhos/m/posts/2026-11-29-carrossel/01.jpg",
@@ -654,7 +654,10 @@
         "loja": "Amazon",
         "link": "https://amzn.to/4B5ckEh"
       }
-    ]
+    ],
+    "media_id": "18385260595235217",
+    "link": "https://www.instagram.com/p/DgVv1ksjhlN/",
+    "publicado_em": "2026-11-29T18:00-03:00"
   },
   {
     "id": "2026-11-29-reels-b",
