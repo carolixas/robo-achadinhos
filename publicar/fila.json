@@ -664,7 +664,7 @@
     "tipo": "reels",
     "tema": "cantinho dos gatos do Mercado Livre",
     "quando": "2026-11-29T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "pra quem tem gato e ama casa bonita 🐈\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-11-29-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-11-29-reels-b/capa.jpg",
@@ -712,6 +712,10 @@
         "loja": "Mercado Livre",
         "link": "https://meli.la/1mNEy4S"
       }
-    ]
+    ],
+    "teste_reels": true,
+    "media_id": "18353264257269017",
+    "link": "https://www.instagram.com/reel/DgWB1zFIap0/",
+    "publicado_em": "2026-11-29T20:38-03:00"
   }
 ]
