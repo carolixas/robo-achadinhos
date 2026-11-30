@@ -845,7 +845,7 @@
     "tipo": "reels",
     "tema": "home office bonito da Amazon",
     "quando": "2026-11-30T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "home office que dá vontade de trabalhar 💻✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-11-30-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-11-30-reels-b/capa.jpg",
@@ -887,6 +887,9 @@
         "link": "https://amzn.to/4AZrDOD"
       }
     ],
-    "teste_reels": true
+    "teste_reels": true,
+    "media_id": "18119923406111041",
+    "link": "https://www.instagram.com/reel/DgYlt02BKer/",
+    "publicado_em": "2026-11-30T20:30-03:00"
   }
 ]
