@@ -1022,36 +1022,28 @@
   "pasta_mac": "posts/25-carrossel-penteadeira-shopee",
   "produtos": [
    {
-    "nome": "porta-joias de acrílico 3 gavetas",
-    "preco": "R$ 38",
-    "preco_num": 37.99,
-    "loja": "Shopee",
-    "link": "https://s.shopee.com.br/907EEh2AKc",
-    "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-joias-acrilico-3-gavetas/"
-   },
-   {
-    "nome": "expositor de perfumes 3 andares",
-    "preco": "R$ 30",
-    "preco_num": 29.99,
-    "loja": "Shopee",
-    "link": "https://s.shopee.com.br/6q2jeh1wy7",
-    "link_canal": "https://carolixas.github.io/robo-achadinhos/l/expositor-perfumes-3-andares-2/"
-   },
-   {
-    "nome": "organizador de maquiagem giratório 360°",
-    "preco": "R$ 37",
-    "preco_num": 36.9,
-    "loja": "Shopee",
-    "link": "https://s.shopee.com.br/6fjJSO2aJ4",
-    "link_canal": "https://carolixas.github.io/robo-achadinhos/l/organizador-maquiagem-giratorio-2/"
-   },
-   {
     "nome": "caixa de joias de couro 3 camadas",
     "preco": "R$ 50",
     "preco_num": 49.99,
     "loja": "Shopee",
     "link": "https://s.shopee.com.br/9Kk4dJ0tei",
     "link_canal": "https://carolixas.github.io/robo-achadinhos/l/caixa-joias-couro-3-camadas/"
+   },
+   {
+    "nome": "porta-joias de veludo com tampa de vidro",
+    "preco": "R$ 15",
+    "preco_num": 14.99,
+    "loja": "Shopee",
+    "link": "https://s.shopee.com.br/9zzlQWyMIu",
+    "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-joias-veludo-tampa-vidro/"
+   },
+   {
+    "nome": "prateleira de acrílico 2 andares",
+    "preco": "R$ 22",
+    "preco_num": 22.49,
+    "loja": "Shopee",
+    "link": "https://s.shopee.com.br/7Afa3J0gI9",
+    "link_canal": "https://carolixas.github.io/robo-achadinhos/l/prateleira-acrilico-2-andares/"
    },
    {
     "nome": "porta-pincel acrílico diamante",
@@ -1068,6 +1060,14 @@
     "loja": "Shopee",
     "link": "https://s.shopee.com.br/3qP85BDN3Z",
     "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-algodao-tampa/"
+   },
+   {
+    "nome": "espelho com LED 80x50 cm",
+    "preco": "R$ 162",
+    "preco_num": 161.91,
+    "loja": "Shopee",
+    "link": "https://s.shopee.com.br/5AuVfdd1Z3",
+    "link_canal": "https://carolixas.github.io/robo-achadinhos/l/espelho-led-80x50/"
    }
   ]
  }
