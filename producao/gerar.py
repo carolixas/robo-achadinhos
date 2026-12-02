@@ -258,7 +258,7 @@ def carrossel(spec, base):
     os.makedirs(pasta, exist_ok=True)
     capa = spec["capa"]
     src = abrir(base, capa["imagem"])
-    fr = src.resize((CW, CH), Image.LANCZOS, box=caixa(src, CW, CH, 1.0, capa.get("fx", .5), capa.get("fy", .5))).convert("RGBA")
+    fr = src.resize((CW, CH), Image.LANCZOS, box=caixa(src, CW, CH, capa.get("zoom", 1.0), capa.get("fx", .5), capa.get("fy", .5))).convert("RGBA")
     L = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
     L.alpha_composite(Image.new("RGBA", (CW, CH), (0, 0, 0, 40)))
     f = F(HEROS, 66)
