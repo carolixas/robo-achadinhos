@@ -180,7 +180,7 @@ def reels(spec, base):
     capa = spec["capa"]
     src = abrir(base, capa["imagem"])
     caminho = os.path.join(tmpdir, "s00.mp4")
-    codificar(caminho, quadros(src, 2.8, [ov_texto(titulo_layer(W, H, spec["titulo"], 140), 0.1, 0.4)], capa.get("fx", .5), capa.get("fy", .5)))
+    codificar(caminho, quadros(src, 2.8, [ov_texto(titulo_layer(W, H, spec["titulo"], 140), 0.1, 0.4)], capa.get("fx", .5), capa.get("fy", .5), capa.get("zoom", 1.0)))
     partes.append(caminho)
     for i, it in enumerate(spec["itens"], 1):
         src = abrir(base, it["imagem"])
@@ -277,7 +277,7 @@ def carrossel(spec, base):
 def previa(spec, base):
     """Folha com capa + cada item (Reels) para conferir antes de renderizar."""
     shots = [next(quadros(abrir(base, spec["capa"]["imagem"]), 1 / FPS, [lambda fr, t: fr.alpha_composite(titulo_layer(W, H, spec["titulo"], 140))],
-                          spec["capa"].get("fx", .5), spec["capa"].get("fy", .5)))]
+                          spec["capa"].get("fx", .5), spec["capa"].get("fy", .5), spec["capa"].get("zoom", 1.0)))]
     for i, it in enumerate(spec["itens"], 1):
         Lt, C = item_layer(i, it), cartao(base, it)
         shots.append(next(quadros(abrir(base, it["imagem"]), 1 / FPS, [lambda fr, t, Lt=Lt: fr.alpha_composite(Lt), lambda fr, t, C=C: fr.alpha_composite(C, (50, 1395))],
