@@ -1,23 +1,28 @@
 {
- "2026-12-03-reels-a": {
-  "s58262494523.jpg": "https://cf.shopee.com.br/file/br-11134207-820la-mphyhjqp1on7e3",
-  "s20452224775.jpg": "https://cf.shopee.com.br/file/sg-11134201-8260p-mkcfopp4p5hc85",
-  "s23899779442.jpg": "https://cf.shopee.com.br/file/br-11134207-820lf-mtlhcjh09qtdcb",
-  "s58218039348.jpg": "https://cf.shopee.com.br/file/br-11134201-820m7-mvowhoevcd1cb3",
-  "s58201876118.jpg": "https://cf.shopee.com.br/file/br-11134207-820lj-mruhornqtu6d89",
-  "s11249524489.jpg": "https://cf.shopee.com.br/file/br-11134207-820ln-mui8rm4lju2r41",
-  "s25440182699.jpg": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m4obrqddtont89",
-  "s23395159326.jpg": "https://cf.shopee.com.br/file/sg-11134201-8258g-mritv569n30n4e"
- },
- "2026-12-03-carrossel": {
-  "s49068833529.jpg": "https://cf.shopee.com.br/file/sg-11134201-82583-mtza03zkt8g066",
-  "s58269413997.jpg": "https://cf.shopee.com.br/file/br-11134207-820mh-mtqvzadraark14",
-  "s58267776581.jpg": "https://cf.shopee.com.br/file/br-11134207-820lo-msvy65ycrw9267",
-  "s23993058946.jpg": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwpze1ju3ekyaa",
-  "s58260364524.jpg": "https://cf.shopee.com.br/file/br-11134207-820lp-mo05fes4kzcyad",
-  "s21297728278.jpg": "https://cf.shopee.com.br/file/br-11134207-820m4-mp1112dgfsw028",
-  "s23498052271.jpg": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk811k8aieipfa",
-  "s23398148248.jpg": "https://cf.shopee.com.br/file/br-11134207-7r98o-m58jq2p1rr1u7e",
-  "s58202113302.jpg": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkhk1x8ytrsxdd"
+ "2026-12-03-reels-b": {
+  "caminho1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_657097-MLB116606078656_092026-F.jpg",
+  "caminho2.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_845558-MLB118116799613_092026-F.jpg",
+  "caminho3.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_902240-MLB116606138116_092026-F.jpg",
+  "caminho4.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_806198-MLB116606049040_092026-F.jpg",
+  "sousplat1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_730391-MLB109297229277_032026-F.jpg",
+  "sousplat2.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_622162-MLA120675979789_112026-F.jpg",
+  "sousplat3.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_683582-MLB110213761546_052026-F.jpg",
+  "sousplat4.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_978104-MLB109297109823_032026-F.jpg",
+  "guardanapo1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_663758-MLB120488675481_102026-F.jpg",
+  "guardanapo2.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_805623-MLA91406385032_092025-F.jpg",
+  "guardanapo3.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_733237-MLB120488853957_102026-F.jpg",
+  "guardanapo4.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_835663-MLB120487972779_102026-F.jpg",
+  "arvore1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_696164-MLB116776031571_082026-F.jpg",
+  "arvore2.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_952565-MLA120244169906_112026-F.jpg",
+  "arvore3.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_794736-MLB116775914009_082026-F.jpg",
+  "arvore4.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_608788-MLB116776265547_082026-F.jpg",
+  "tacas1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_877402-MLA95496343872_102025-F.jpg",
+  "tacas2.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_715790-MLA95497064818_102025-F.jpg",
+  "tacas3.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_854175-MLA95936130317_102025-F.jpg",
+  "tacas4.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_961820-MLA95936425505_102025-F.jpg",
+  "velas1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_778084-MLB114902444061_072026-F.jpg",
+  "velas2.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_917936-MLA115192377989_072026-F.jpg",
+  "velas3.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_770109-MLB86286398016_062025-F.jpg",
+  "velas4.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_971102-MLB81094912020_122024-F.jpg"
  }
 }
