@@ -1419,5 +1419,165 @@
    }
   ],
   "teste_reels": true
+ },
+ {
+  "id": "2026-12-04-extra",
+  "tipo": "carrossel",
+  "tema": "cantinho de leitura da Amazon",
+  "quando": "2026-12-04T15:00:00-03:00",
+  "status": "aguardando",
+  "legenda": "cantinho de leitura pra ler tudo que ficou pra trás nas férias 📚☕️\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+  "imagens": [
+   "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-04-extra/01.jpg",
+   "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-04-extra/02.jpg",
+   "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-04-extra/03.jpg",
+   "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-04-extra/04.jpg",
+   "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-04-extra/05.jpg",
+   "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-04-extra/06.jpg",
+   "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-04-extra/07.jpg"
+  ],
+  "pasta_mac": "posts/32-carrossel-leitura-amazon",
+  "produtos": [
+   {
+    "nome": "prateleira invisível para livros",
+    "preco": "R$ 35",
+    "preco_num": 34.9,
+    "loja": "Amazon",
+    "link": "https://amzn.to/49C1Znk"
+   },
+   {
+    "nome": "suporte de leitura para livro e tablet",
+    "preco": "R$ 105",
+    "preco_num": 105.44,
+    "loja": "Amazon",
+    "link": "https://amzn.to/4A1yhmC"
+   },
+   {
+    "nome": "luminária articulada com base",
+    "preco": "R$ 114",
+    "preco_num": 113.9,
+    "loja": "Amazon",
+    "link": "https://amzn.to/49C3AJO"
+   },
+   {
+    "nome": "luz de leitura com clipe recarregável",
+    "preco": "R$ 23",
+    "preco_num": 23.0,
+    "loja": "Amazon",
+    "link": "https://amzn.to/4tzMEwO"
+   },
+   {
+    "nome": "marcadores de página magnéticos Van Gogh (kit 4)",
+    "preco": "R$ 33",
+    "preco_num": 32.9,
+    "loja": "Amazon",
+    "link": "https://amzn.to/4A4nIPL"
+   },
+   {
+    "nome": "manta boho com franjas para sofá",
+    "preco": "R$ 40",
+    "preco_num": 39.9,
+    "loja": "Amazon",
+    "link": "https://amzn.to/4tLcoXi"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-extra",
+  "tipo": "reels",
+  "tema": "churrasco de fim de ano do Mercado Livre",
+  "quando": "2026-12-05T15:00:00-03:00",
+  "status": "aguardando",
+  "legenda": "churrasco de fim de ano com cara de profissional 🔥🥩\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+  "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-05-extra/reels.mp4",
+  "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-05-extra/capa.jpg",
+  "pasta_mac": "posts/33-reels-churrasco-ml",
+  "produtos": [
+   {
+    "nome": "tábua de churrasco de teca 35x28 cm",
+    "preco": "R$ 63",
+    "preco_num": 63.31,
+    "loja": "Mercado Livre",
+    "link": "https://meli.la/1yD7pFp"
+   },
+   {
+    "nome": "kit churrasco 3 peças inox com estojo",
+    "preco": "R$ 68",
+    "preco_num": 67.9,
+    "loja": "Mercado Livre",
+    "link": "https://meli.la/22udxr5"
+   },
+   {
+    "nome": "avental de couro churrasqueiro",
+    "preco": "R$ 79",
+    "preco_num": 78.9,
+    "loja": "Mercado Livre",
+    "link": "https://meli.la/2GcpoXj"
+   },
+   {
+    "nome": "cooler pequeno 5 litros",
+    "preco": "R$ 40",
+    "preco_num": 39.99,
+    "loja": "Mercado Livre",
+    "link": "https://meli.la/23jiAz7"
+   }
+  ],
+  "teste_reels": true
+ },
+ {
+  "id": "2026-12-06-extra",
+  "tipo": "reels",
+  "tema": "presentes de natal até R$ 100 da Amazon",
+  "quando": "2026-12-06T15:00:00-03:00",
+  "status": "aguardando",
+  "legenda": "presentes de natal até R$ 100 que todo mundo gosta 🎁\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+  "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-06-extra/reels.mp4",
+  "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-06-extra/capa.jpg",
+  "pasta_mac": "posts/34-reels-presentes-amazon",
+  "produtos": [
+   {
+    "nome": "caneca térmica Contigo 414 ml",
+    "preco": "R$ 51",
+    "preco_num": 50.51,
+    "loja": "Amazon",
+    "link": "https://amzn.to/3XOlKFz"
+   },
+   {
+    "nome": "garrafa térmica inox Wolff 500 ml",
+    "preco": "R$ 43",
+    "preco_num": 42.86,
+    "loja": "Amazon",
+    "link": "https://amzn.to/4jhVa01"
+   },
+   {
+    "nome": "kit banho chá branco e gengibre",
+    "preco": "R$ 80",
+    "preco_num": 79.99,
+    "loja": "Amazon",
+    "link": "https://amzn.to/4tN2J2j"
+   },
+   {
+    "nome": "kit necessaire organizador de mala (7 peças)",
+    "preco": "R$ 77",
+    "preco_num": 76.92,
+    "loja": "Amazon",
+    "link": "https://amzn.to/4jtXHDg"
+   },
+   {
+    "nome": "jogo Taco Gato Cabra Queijo Pizza",
+    "preco": "R$ 61",
+    "preco_num": 60.99,
+    "loja": "Amazon",
+    "link": "https://amzn.to/4lsgscD"
+   },
+   {
+    "nome": "jogo Detetive Estrela",
+    "preco": "R$ 88",
+    "preco_num": 87.72,
+    "loja": "Amazon",
+    "link": "https://amzn.to/4ltoYIm"
+   }
+  ],
+  "teste_reels": true
  }
 ]
