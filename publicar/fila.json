@@ -1382,7 +1382,7 @@
     "tipo": "reels",
     "tema": "closet organizado da Amazon",
     "quando": "2026-12-04T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "closet organizado de dar gosto, tudo na amazon 👗✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-04-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-04-reels-b/capa.jpg",
@@ -1424,7 +1424,10 @@
         "link": "https://amzn.to/490taYR"
       }
     ],
-    "teste_reels": true
+    "teste_reels": true,
+    "media_id": "17891168685492480",
+    "link": "https://www.instagram.com/reel/Dgi46QXBF-v/",
+    "publicado_em": "2026-12-04T20:30-03:00"
   },
   {
     "id": "2026-12-04-extra",
