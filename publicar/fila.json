@@ -1722,7 +1722,7 @@
     "tipo": "reels",
     "tema": "cantinho do cachorro do Mercado Livre",
     "quando": "2026-12-05T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "cantinho do cachorro que ele merece 🐶🦴\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-05-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-05-reels-b/capa.jpg",
@@ -1757,6 +1757,9 @@
         "link": "https://meli.la/1SM4Lrz"
       }
     ],
-    "teste_reels": true
+    "teste_reels": true,
+    "media_id": "18004513608041470",
+    "link": "https://www.instagram.com/reel/DglekA8v-5B/",
+    "publicado_em": "2026-12-05T20:38-03:00"
   }
 ]
