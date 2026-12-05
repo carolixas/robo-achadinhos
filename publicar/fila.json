@@ -1499,7 +1499,7 @@
     "tipo": "reels",
     "tema": "churrasco de fim de ano do Mercado Livre",
     "quando": "2026-12-05T15:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "churrasco de fim de ano com cara de profissional 🔥🥩\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-05-extra/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-05-extra/capa.jpg",
@@ -1534,7 +1534,10 @@
         "link": "https://meli.la/23jiAz7"
       }
     ],
-    "teste_reels": true
+    "teste_reels": true,
+    "media_id": "18123426148982847",
+    "link": "https://www.instagram.com/reel/Dgk35vNB74y/",
+    "publicado_em": "2026-12-05T15:00-03:00"
   },
   {
     "id": "2026-12-06-extra",
