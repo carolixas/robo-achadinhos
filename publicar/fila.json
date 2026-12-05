@@ -1657,7 +1657,7 @@
     "tipo": "carrossel",
     "tema": "spa em casa da Amazon",
     "quando": "2026-12-05T18:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "spa em casa pro autocuidado de sábado 🛁🫧\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "imagens": [
       "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-05-carrossel/01.jpg",
@@ -1712,7 +1712,10 @@
         "loja": "Amazon",
         "link": "https://amzn.to/4BjVC4a"
       }
-    ]
+    ],
+    "media_id": "17918246889571745",
+    "link": "https://www.instagram.com/p/DglMjKDGv1k/",
+    "publicado_em": "2026-12-05T18:00-03:00"
   },
   {
     "id": "2026-12-05-reels-b",
