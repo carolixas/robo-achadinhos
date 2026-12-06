@@ -1892,7 +1892,7 @@
     "tipo": "reels",
     "tema": "mala de fim de ano do Mercado Livre",
     "quando": "2026-12-06T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "mala de fim de ano organizada sem estresse ✈️🧳\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-06-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-06-reels-b/capa.jpg",
@@ -1934,6 +1934,9 @@
         "link": "https://meli.la/13YffeB"
       }
     ],
-    "teste_reels": true
+    "teste_reels": true,
+    "media_id": "18393409090233668",
+    "link": "https://www.instagram.com/reel/DgoDafMzAav/",
+    "publicado_em": "2026-12-06T20:38-03:00"
   }
 ]
