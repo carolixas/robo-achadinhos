@@ -2058,7 +2058,7 @@
     "tipo": "reels",
     "tema": "cozinha bonita do Mercado Livre",
     "quando": "2026-12-07T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "cozinha bonita com coisinhas que custam pouco 🍳🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-07-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-07-reels-b/capa.jpg",
@@ -2100,6 +2100,9 @@
         "link": "https://meli.la/2ehAVhy"
       }
     ],
-    "teste_reels": true
+    "teste_reels": true,
+    "media_id": "18649284571046479",
+    "link": "https://www.instagram.com/reel/Dgqpsi2vBeI/",
+    "publicado_em": "2026-12-07T20:51-03:00"
   }
 ]
