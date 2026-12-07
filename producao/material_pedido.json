@@ -1,12 +1,43 @@
 {
- "2026-12-07-reels-a": {
-  "s19599212641.jpg": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsf2ra3r2fwt16",
-  "s22198775999.jpg": "https://cf.shopee.com.br/file/sg-11134201-7rdw3-mcmj9xa3hgzg64",
-  "s23799673151.jpg": "https://cf.shopee.com.br/file/sg-11134201-825au-mt7f3evn73ep44",
-  "s22698677025.jpg": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhg7txeyy7erfb",
-  "s58209266220.jpg": "https://cf.shopee.com.br/file/br-11134207-820ln-mnbwfdgmwtmq73",
-  "s22893127401.jpg": "https://cf.shopee.com.br/file/sg-11134201-7rd44-lxb4fvikwlu239",
-  "s22398909771.jpg": "https://cf.shopee.com.br/file/br-11134207-81z1k-mer1v8kf6cjmad",
-  "s58251353658.jpg": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqf3kve4phd06"
+ "2026-12-07-carrossel": {
+  "espelho1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_888502-MLB113940810966_072026-F.jpg",
+  "espelho2.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_737060-MLB113032345212_072026-F.jpg",
+  "espelho3.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_720887-MLB113986404340_072026-F.jpg",
+  "espelho4.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_718868-MLB113032198396_072026-F.jpg",
+  "prateleira1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_679661-MLB109286331517_032026-F.jpg",
+  "prateleira2.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_956534-MLB108488697786_032026-F.jpg",
+  "prateleira3.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_672282-MLB109286241463_032026-F.jpg",
+  "prateleira4.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_614312-MLB109287341961_032026-F.jpg",
+  "arandela1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_664523-MLA117399617422_102026-F.jpg",
+  "arandela2.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_668929-MLA119741756848_112026-F.jpg",
+  "arandela3.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_908924-MLA99733449703_112025-F.jpg",
+  "arandela4.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_664208-MLA99251329076_112025-F.jpg",
+  "relogio1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_934351-MLA96413356401_102025-F.jpg",
+  "quadros1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_846617-MLB110508163419_042026-F.jpg",
+  "quadros2.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_881682-MLA118671912150_102026-F.jpg",
+  "quadros3.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_631094-MLB110508193369_042026-F.jpg",
+  "quadros4.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_676426-MLB109626994530_042026-F.jpg"
+ },
+ "2026-12-07-reels-b": {
+  "utensilios1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_646397-MLA99585880706_122025-F.jpg",
+  "utensilios2.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_796303-MLA93489952349_092025-F.jpg",
+  "utensilios3.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_844798-MLA94229468657_102025-F.jpg",
+  "utensilios4.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_729675-MLA93805628922_102025-F.jpg",
+  "escorredor1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_691928-MLB90373144899_082025-F.jpg",
+  "escorredor2.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_984543-MLA120499208778_112026-F.jpg",
+  "escorredor3.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_965306-MLB89992533610_082025-F.jpg",
+  "escorredor4.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_996168-MLB91270220565_082025-F.jpg",
+  "panos1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_654313-MLA101784231037_122025-F.jpg",
+  "panos2.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_679227-MLA118233155177_092026-F.jpg",
+  "panos3.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_739560-MLB118277311158_102026-F.jpg",
+  "panos4.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_989582-MLA110788892062_052026-F.jpg",
+  "dispenser1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_976584-MLA117700205303_092026-F.jpg",
+  "dispenser2.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_731374-MLA116520288754_092026-F.jpg",
+  "dispenser3.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_781376-MLA117700060431_092026-F.jpg",
+  "dispenser4.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_668468-MLA117700060441_092026-F.jpg",
+  "pote1.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_780519-MLB93429757634_092025-F.jpg",
+  "pote2.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_948441-MLA93429962494_092025-F.jpg",
+  "pote3.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_910338-MLB93847830021_092025-F.jpg",
+  "pote4.jpg": "https://http2.mlstatic.com/D_NQ_NP_2X_989220-MLB93847912765_092025-F.jpg"
  }
 }
