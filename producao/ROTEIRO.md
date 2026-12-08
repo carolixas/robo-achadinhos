@@ -39,6 +39,7 @@ Critérios: estética clean/aconchegante/"parece caro" (neutros, madeira, vidro,
   `fetch('/associates/sitestripe/getShortUrl?longUrl='+encodeURIComponent('https://www.amazon.com.br/dp/<ASIN>?tag=achadosd09778-20')+'&marketplaceId=526970').then(r=>r.json())` → `shortUrl` (`https://amzn.to/...`).
   O Chrome precisa estar logado na amazon.com.br com a conta de Associados achadosd09778-20 (a da Carol); deslogado, o encurtador devolve uma página HTML em vez de JSON. Nesse caso use o link longo `https://www.amazon.com.br/dp/<ASIN>?tag=achadosd09778-20` (funciona igual) e avise a Carol pra logar.
 - **Mercado Livre**: na página do produto (logada), use a barra de afiliados do topo ("Compartilhar"/"Gerar link") e copie o `https://meli.la/...`.
+  Mais rápido (desde 08/12): numa aba de www.mercadolivre.com.br rode `fetch('/affiliate-program/api/v2/stripe/user/links',{method:'POST',credentials:'include',headers:{'content-type':'application/json'},body:JSON.stringify({url:'<url do produto>',tag:'monetizacaodevideos'})}).then(r=>r.json())` → `short_url`. Serve até para URLs de produto.mercadolivre.com.br (onde o JS é bloqueado).
 - Se não conseguir o link de afiliado de um produto, troque o produto.
 
 ## 4. Baixar as fotos
