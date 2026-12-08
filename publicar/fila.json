@@ -2175,7 +2175,7 @@
     "tipo": "carrossel",
     "tema": "achados pros gatos do Mercado Livre",
     "quando": "2026-12-08T18:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "pros gatinhos da casa viverem no luxo 🐈✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "imagens": [
       "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-08-carrossel/01.jpg",
@@ -2230,7 +2230,10 @@
         "loja": "Mercado Livre",
         "link": "https://meli.la/1NfPYXr"
       }
-    ]
+    ],
+    "media_id": "18031042595863546",
+    "link": "https://www.instagram.com/p/Dgs698VmksJ/",
+    "publicado_em": "2026-12-08T18:00-03:00"
   },
   {
     "id": "2026-12-08-reels-b",
