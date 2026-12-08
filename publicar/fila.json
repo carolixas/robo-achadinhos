@@ -2110,7 +2110,7 @@
     "tipo": "reels",
     "tema": "home office bonito da Shopee",
     "quando": "2026-12-08T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "home office mais bonito (e organizado) sem gastar muito 💻🌿\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-08-reels-a/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-08-reels-a/capa.jpg",
@@ -2165,7 +2165,10 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mesa-dobravel-notebook/"
       }
     ],
-    "teste_reels": true
+    "teste_reels": true,
+    "media_id": "18117421544141588",
+    "link": "https://www.instagram.com/reel/DgsYGQBgBja/",
+    "publicado_em": "2026-12-08T12:56-03:00"
   },
   {
     "id": "2026-12-08-carrossel",
