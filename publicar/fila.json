@@ -2104,5 +2104,185 @@
     "media_id": "18649284571046479",
     "link": "https://www.instagram.com/reel/Dgqpsi2vBeI/",
     "publicado_em": "2026-12-07T20:51-03:00"
+  },
+  {
+    "id": "2026-12-08-reels-a",
+    "tipo": "reels",
+    "tema": "home office bonito da Shopee",
+    "quando": "2026-12-08T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "home office mais bonito (e organizado) sem gastar muito 💻🌿\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-08-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-08-reels-a/capa.jpg",
+    "pasta_mac": "posts/44-reels-home-office-shopee",
+    "produtos": [
+      {
+        "nome": "suporte de monitor de MDF com nichos",
+        "preco": "R$ 40",
+        "preco_num": 39.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7Kz9p7t1Qq",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/suporte-monitor-mdf-nichos/"
+      },
+      {
+        "nome": "quadro memory board de grade metálica",
+        "preco": "R$ 20",
+        "preco_num": 19.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1LhwfxshEh",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/memory-board-grade-metalica/"
+      },
+      {
+        "nome": "organizador com bandeja efeito palha",
+        "preco": "R$ 37",
+        "preco_num": 37.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/60TmEVKU69",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/organizador-bandeja-palha/"
+      },
+      {
+        "nome": "luminária retrô recarregável",
+        "preco": "R$ 52",
+        "preco_num": 52.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/30qAf00lsk",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/luminaria-retro-recarregavel/"
+      },
+      {
+        "nome": "abajur bolinha de cerâmica artesanal",
+        "preco": "R$ 57",
+        "preco_num": 56.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/60TmEVpLnU",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/abajur-bolinha-ceramica/"
+      },
+      {
+        "nome": "mesa dobrável pro notebook",
+        "preco": "R$ 43",
+        "preco_num": 42.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/20xdTKDKFL",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mesa-dobravel-notebook/"
+      }
+    ],
+    "teste_reels": true
+  },
+  {
+    "id": "2026-12-08-carrossel",
+    "tipo": "carrossel",
+    "tema": "achados pros gatos do Mercado Livre",
+    "quando": "2026-12-08T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "pros gatinhos da casa viverem no luxo 🐈✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-08-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-08-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-08-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-08-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-08-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-08-carrossel/06.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-08-carrossel/07.jpg"
+    ],
+    "pasta_mac": "posts/45-carrossel-gatos-ml",
+    "produtos": [
+      {
+        "nome": "fonte bebedouro com filtro pra gatos",
+        "preco": "R$ 70",
+        "preco_num": 69.99,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2DKVkGU"
+      },
+      {
+        "nome": "caixa de areia fechada com gaveta",
+        "preco": "R$ 145",
+        "preco_num": 144.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2N57F5y"
+      },
+      {
+        "nome": "caminha redonda sherpa",
+        "preco": "R$ 36",
+        "preco_num": 36.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2ESiUaQ"
+      },
+      {
+        "nome": "arranhador com brinquedo",
+        "preco": "R$ 33",
+        "preco_num": 33.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/11Y6Tnm"
+      },
+      {
+        "nome": "brinquedo automático de pena recarregável",
+        "preco": "R$ 79",
+        "preco_num": 78.99,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2rvztgE"
+      },
+      {
+        "nome": "túnel labirinto dobrável",
+        "preco": "R$ 30",
+        "preco_num": 29.54,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1NfPYXr"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-reels-b",
+    "tipo": "reels",
+    "tema": "luminárias aconchegantes do Mercado Livre",
+    "quando": "2026-12-08T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "luz amarelinha deixa qualquer canto aconchegante 💡🤎\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-08-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-08-reels-b/capa.jpg",
+    "pasta_mac": "posts/46-reels-luminarias-ml",
+    "produtos": [
+      {
+        "nome": "abajur de madeira imbuia com cúpula de tecido",
+        "preco": "R$ 65",
+        "preco_num": 65.22,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2ZGzZHM"
+      },
+      {
+        "nome": "abajur pregueado sem fio touch",
+        "preco": "R$ 36",
+        "preco_num": 35.99,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2mCfjb7"
+      },
+      {
+        "nome": "luminárias douradas sem fio (kit 2)",
+        "preco": "R$ 87",
+        "preco_num": 87.09,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/12NaSV5"
+      },
+      {
+        "nome": "abajur gota verde",
+        "preco": "R$ 57",
+        "preco_num": 57.13,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1VA6y5L"
+      },
+      {
+        "nome": "abajur torneado com base de madeira",
+        "preco": "R$ 78",
+        "preco_num": 78.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1fQiiJo"
+      },
+      {
+        "nome": "arandela LED sem fio com sensor",
+        "preco": "R$ 77",
+        "preco_num": 76.62,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1VHJuEf"
+      }
+    ],
+    "teste_reels": true
   }
 ]
