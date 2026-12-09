@@ -2293,5 +2293,182 @@
     "media_id": "18223037146348188",
     "link": "https://www.instagram.com/reel/DgtMFzkTQI4/",
     "publicado_em": "2026-12-08T20:30-03:00"
+  },
+  {
+    "id": "2026-12-09-reels-a",
+    "tipo": "reels",
+    "tema": "natal aconchegante da Shopee",
+    "quando": "2026-12-09T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "a casa já pode entrar no clima de natal 🎄✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-09-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-09-reels-a/capa.jpg",
+    "pasta_mac": "posts/47-reels-natal-shopee",
+    "produtos": [
+      {
+        "nome": "fio de fada luz quente (10 a 30 m)",
+        "preco": "R$ 47",
+        "preco_num": 46.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8AYIPK0kuW",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/fio-de-fada-natal-10-30m/"
+      },
+      {
+        "nome": "estrela ponteira dourada com laço",
+        "preco": "R$ 15",
+        "preco_num": 14.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/AKcmzJnhgg",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/estrela-ponteira-dourada-laco/"
+      },
+      {
+        "nome": "saia de árvore de veludo com borda dourada",
+        "preco": "R$ 28",
+        "preco_num": 28.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5VXXEQoVO9",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/saia-arvore-veludo-dourada/"
+      },
+      {
+        "nome": "enfeites espelhados de acrílico (kit 8)",
+        "preco": "R$ 20",
+        "preco_num": 19.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6fjUcYFjpG",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/enfeites-acrilico-espelhado/"
+      },
+      {
+        "nome": "bolas de natal 10 a 15 cm",
+        "preco": "R$ 23",
+        "preco_num": 22.8,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/50bGdVYoFX",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bolas-natal-10-15cm/"
+      },
+      {
+        "nome": "mini árvores nevadas (kit 3)",
+        "preco": "R$ 28",
+        "preco_num": 27.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7AflDTDpoL",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mini-arvores-nevadas-kit3/"
+      }
+    ],
+    "teste_reels": true
+  },
+  {
+    "id": "2026-12-09-carrossel",
+    "tipo": "carrossel",
+    "tema": "bar em casa pro réveillon da Shopee",
+    "quando": "2026-12-09T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "o bar de casa pronto pra virada 🥂✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-09-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-09-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-09-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-09-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-09-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-09-carrossel/06.jpg"
+    ],
+    "pasta_mac": "posts/48-carrossel-bar-shopee",
+    "produtos": [
+      {
+        "nome": "copos canelados de vidro (kit 6)",
+        "preco": "R$ 40",
+        "preco_num": 39.77,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1157sGpXaa",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/copos-canelados-aurora-kit6/"
+      },
+      {
+        "nome": "champanheira oval de acrílico 5 L",
+        "preco": "R$ 38",
+        "preco_num": 37.89,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5Augpu11RP",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/champanheira-oval-acrilico-5l/"
+      },
+      {
+        "nome": "kit caipirinha inox 4 peças",
+        "preco": "R$ 39",
+        "preco_num": 38.89,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9KkFnZBYgr",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-caipirinha-inox-4-pecas/"
+      },
+      {
+        "nome": "suporte de vinho de MDF pra 4 taças",
+        "preco": "R$ 18",
+        "preco_num": 17.96,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3qPJFT1E3M",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/suporte-vinho-mdf-4-tacas/"
+      },
+      {
+        "nome": "porta-vinho de couro sintético",
+        "preco": "R$ 30",
+        "preco_num": 29.5,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1LhyGsAk7r",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-vinho-couro-sintetico/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-reels-b",
+    "tipo": "reels",
+    "tema": "despensa organizada do Mercado Livre",
+    "quando": "2026-12-09T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "aquela despensa que dá gosto de abrir 🫙🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-09-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-09-reels-b/capa.jpg",
+    "pasta_mac": "posts/49-reels-despensa-ml",
+    "produtos": [
+      {
+        "nome": "potes de vidro com tampa de bambu (kit 6)",
+        "preco": "R$ 53",
+        "preco_num": 52.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2WBGfGR"
+      },
+      {
+        "nome": "potes herméticos 1 L com tampa de bambu (kit 3)",
+        "preco": "R$ 48",
+        "preco_num": 47.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2V3YF3K"
+      },
+      {
+        "nome": "cestos organizadores com alça de madeira (kit 3)",
+        "preco": "R$ 53",
+        "preco_num": 53.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/17tit7s"
+      },
+      {
+        "nome": "dispenser giratório de alimentos 6 divisórias",
+        "preco": "R$ 76",
+        "preco_num": 75.99,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2LTk7RD"
+      },
+      {
+        "nome": "potinhos de tempero de vidro (kit 6)",
+        "preco": "R$ 41",
+        "preco_num": 40.56,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/15jK5bn"
+      },
+      {
+        "nome": "etiquetas de vinil (68 un.) + caneta giz",
+        "preco": "R$ 19",
+        "preco_num": 19.4,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1Csyg4W"
+      }
+    ],
+    "teste_reels": true
   }
 ]
