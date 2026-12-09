@@ -2299,7 +2299,7 @@
     "tipo": "reels",
     "tema": "natal aconchegante da Shopee",
     "quando": "2026-12-09T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "a casa já pode entrar no clima de natal 🎄✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-09-reels-a/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-09-reels-a/capa.jpg",
@@ -2354,7 +2354,10 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mini-arvores-nevadas-kit3/"
       }
     ],
-    "teste_reels": true
+    "teste_reels": true,
+    "media_id": "18133436971695369",
+    "link": "https://www.instagram.com/reel/Dgu-NV9KMwE/",
+    "publicado_em": "2026-12-09T13:07-03:00"
   },
   {
     "id": "2026-12-09-carrossel",
