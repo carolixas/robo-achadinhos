@@ -2426,7 +2426,7 @@
     "tipo": "reels",
     "tema": "despensa organizada do Mercado Livre",
     "quando": "2026-12-09T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "aquela despensa que dá gosto de abrir 🫙🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-09-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-09-reels-b/capa.jpg",
@@ -2475,6 +2475,9 @@
         "link": "https://meli.la/1Csyg4W"
       }
     ],
-    "teste_reels": true
+    "teste_reels": true,
+    "media_id": "17911519692393887",
+    "link": "https://www.instagram.com/reel/Dgvw5MGognI/",
+    "publicado_em": "2026-12-09T20:30-03:00"
   }
 ]
