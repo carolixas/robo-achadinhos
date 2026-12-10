@@ -113,3 +113,5 @@ Conte quantos produtos de cada categoria ainda não foram enviados (H vazio). Se
 5. Fila "erro" → Pauta G = "Erro" e I = a mensagem; avise a Carol.
 6. Aba **Aprovar** (achadinhos avulsos pro canal): linha com F = "Aprovado", Observação (H) com "link de afiliado pronto" e que ainda não está na aba Produtos (compare pelo link) → nova linha em **Produtos**: A = Sugestão, B = Loja, C = Preço (número), D = o link de dentro da coluna E (só a URL), E = "canal", F = "Na fila", G = data de hoje, I = a URL depois de "canal: " na Observação (só Shopee tem). F = "Recusado" → não faz nada.
 7. Commit/push da fila se mudou. Mensagem final só se algo mudou (1–3 linhas); se nada mudou: "sem novidades".
+
+- **Reels normais (10/12/2026):** a pedido da Carol, os Reels não saem mais em modo "teste" (que só mostrava pra quem não segue e nunca ia pro perfil). Na fila, Reels levam `"teste_reels": false` (ou nada; o padrão do publicar.py agora é falso).

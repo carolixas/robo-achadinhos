@@ -17,10 +17,10 @@ IG_ID = os.environ.get("IG_USER_ID", "17841400158670151")
 TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
 TESTE = os.environ.get("TESTE") == "1"
 FILA = os.path.join(os.path.dirname(__file__), "fila.json")
-# Reels saem como "teste" (Testes de Reels): primeiro só para quem não segue;
-# se for bem nas primeiras ~72 h, o Instagram compartilha sozinho com os seguidores
-# e no perfil (SS_PERFORMANCE). Um post pode desligar com "teste_reels": false.
-TESTE_REELS = True
+# Desde 10/12/2026 (decisão da Carol) os Reels saem NORMAIS: no perfil e para os seguidores.
+# O modo "teste" (Testes de Reels: primeiro só para quem não segue; vai pro perfil só se
+# for bem em ~72 h, SS_PERFORMANCE) pode ser ligado num post com "teste_reels": true.
+TESTE_REELS = False
 TRIAL = json.dumps({"graduation_strategy": "SS_PERFORMANCE"})
 
 
