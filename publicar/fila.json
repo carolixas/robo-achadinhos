@@ -2485,7 +2485,7 @@
     "tipo": "reels",
     "tema": "cantinho do café da Shopee",
     "quando": "2026-12-10T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "um cantinho do café pra deixar a manhã mais gostosa ☕️🤎\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-10-reels-a/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-10-reels-a/capa.jpg",
@@ -2540,7 +2540,10 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bandeja-espelhada-cafe/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18073500521516523",
+    "link": "https://www.instagram.com/reel/DgxjJQ-BJo7/",
+    "publicado_em": "2026-12-10T13:09-03:00"
   },
   {
     "id": "2026-12-10-carrossel",
