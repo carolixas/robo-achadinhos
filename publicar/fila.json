@@ -2615,7 +2615,7 @@
     "tipo": "reels",
     "tema": "casa cheirosa da Shopee",
     "quando": "2026-12-10T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "pra casa ficar sempre cheirosinha 🕯️🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-10-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-10-reels-b/capa.jpg",
@@ -2670,6 +2670,9 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/home-spray-perfume-ambiente/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18111420860346346",
+    "link": "https://www.instagram.com/reel/DgyXZRwPAuc/",
+    "publicado_em": "2026-12-10T20:45-03:00"
   }
 ]
