@@ -2550,7 +2550,7 @@
     "tipo": "carrossel",
     "tema": "penteadeira organizada do Mercado Livre",
     "quando": "2026-12-10T18:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "a penteadeira mais organizadinha (e bonita) 💄✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "imagens": [
       "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-10-carrossel/01.jpg",
@@ -2605,7 +2605,10 @@
         "loja": "Mercado Livre",
         "link": "https://meli.la/2xTzArg"
       }
-    ]
+    ],
+    "media_id": "18420401680084705",
+    "link": "https://www.instagram.com/p/DgyEjoXEe0Y/",
+    "publicado_em": "2026-12-10T18:00-03:00"
   },
   {
     "id": "2026-12-10-reels-b",
