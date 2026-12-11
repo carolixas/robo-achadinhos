@@ -2680,7 +2680,7 @@
     "tipo": "reels",
     "tema": "mesa de natal da Shopee",
     "quando": "2026-12-11T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "a mesa da ceia já pode ficar linda assim 🎄🍽️\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-11-reels-a/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-11-reels-a/capa.jpg",
@@ -2735,7 +2735,10 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/caneca-papai-noel-ceramica/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18058985789812486",
+    "link": "https://www.instagram.com/reel/Dg0DhNDBcUJ/",
+    "publicado_em": "2026-12-11T12:30-03:00"
   },
   {
     "id": "2026-12-11-carrossel",
