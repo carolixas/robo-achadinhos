@@ -2674,5 +2674,191 @@
     "media_id": "18111420860346346",
     "link": "https://www.instagram.com/reel/DgyXZRwPAuc/",
     "publicado_em": "2026-12-10T20:45-03:00"
+  },
+  {
+    "id": "2026-12-11-reels-a",
+    "tipo": "reels",
+    "tema": "mesa de natal da Shopee",
+    "quando": "2026-12-11T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "a mesa da ceia já pode ficar linda assim 🎄🍽️\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-11-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-11-reels-a/capa.jpg",
+    "pasta_mac": "posts/53-reels-mesa-natal-shopee",
+    "produtos": [
+      {
+        "nome": "porta-guardanapos natalinos dourados (kit 6)",
+        "preco": "R$ 19",
+        "preco_num": 19.35,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5fr0cV2QB6",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-guardanapo-natal-dourado/"
+      },
+      {
+        "nome": "porta-guardanapo árvore de natal",
+        "preco": "R$ 19",
+        "preco_num": 18.61,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/AUwGNNk1Mj",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-guardanapo-arvore-natal/"
+      },
+      {
+        "nome": "sousplat trançado redondo 38 cm",
+        "preco": "R$ 29",
+        "preco_num": 28.98,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1qeI3RdLdK",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/sousplat-trancado-38cm/"
+      },
+      {
+        "nome": "guardanapos de tecido de natal (kit 6)",
+        "preco": "R$ 34",
+        "preco_num": 33.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6q2y0dX6FJ",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/guardanapo-oxford-natal-kit6/"
+      },
+      {
+        "nome": "porta-guardanapo com pérolas (kit 10)",
+        "preco": "R$ 23",
+        "preco_num": 22.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/qlkrcKoyl",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-guardanapo-perolas-kit10/"
+      },
+      {
+        "nome": "caneca papai noel de cerâmica",
+        "preco": "R$ 30",
+        "preco_num": 29.98,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/qlkrccHZv",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/caneca-papai-noel-ceramica/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-11-carrossel",
+    "tipo": "carrossel",
+    "tema": "lavabo pronto pras visitas da Shopee",
+    "quando": "2026-12-11T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "o lavabo pronto pra receber as visitas de fim de ano 🤍✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-11-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-11-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-11-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-11-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-11-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-11-carrossel/06.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-11-carrossel/07.jpg"
+    ],
+    "pasta_mac": "posts/54-carrossel-lavabo-shopee",
+    "produtos": [
+      {
+        "nome": "bandeja espelhada dourada",
+        "preco": "R$ 20",
+        "preco_num": 19.98,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6AnHDW6tRx",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bandeja-espelhada-lavabo/"
+      },
+      {
+        "nome": "kit lavabo dispenser + difusor",
+        "preco": "R$ 63",
+        "preco_num": 62.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/40imdY5rwY",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-lavabo-dispenser-difusor/"
+      },
+      {
+        "nome": "difusor de vidro cubo preto",
+        "preco": "R$ 33",
+        "preco_num": 32.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/50bJpO23um",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/difusor-cubo-preto-lavabo/"
+      },
+      {
+        "nome": "toalhas de rosto 45x70 (kit 3)",
+        "preco": "R$ 33",
+        "preco_num": 32.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4LLd28IC8q",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/toalhas-rosto-majestic-kit3/"
+      },
+      {
+        "nome": "porta-toalha preto sem furo",
+        "preco": "R$ 33",
+        "preco_num": 32.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3g5wEuYPgu",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-toalha-preto-sem-furo/"
+      },
+      {
+        "nome": "vasinhos com planta artificial (kit 6)",
+        "preco": "R$ 42",
+        "preco_num": 42.5,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4fyTQkGvSs",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/vasinhos-planta-artificial-kit6/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-reels-b",
+    "tipo": "reels",
+    "tema": "quarto aconchegante do Mercado Livre",
+    "quando": "2026-12-11T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "aquele quarto que dá vontade de não sair da cama 🛏️🤎\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-11-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-11-reels-b/capa.jpg",
+    "pasta_mac": "posts/55-reels-quarto-ml",
+    "produtos": [
+      {
+        "nome": "manta peseira de tricô casal/queen",
+        "preco": "R$ 65",
+        "preco_num": 64.96,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1VFBMia"
+      },
+      {
+        "nome": "abajur de madeira com cúpula plissada",
+        "preco": "R$ 57",
+        "preco_num": 56.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2AJ3zuy"
+      },
+      {
+        "nome": "abajur de cabeceira com base de madeira",
+        "preco": "R$ 70",
+        "preco_num": 70.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1jfVL4W"
+      },
+      {
+        "nome": "tapete redondo felpudo",
+        "preco": "R$ 46",
+        "preco_num": 46.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2DR6ZAa"
+      },
+      {
+        "nome": "capa de almofada de tricô",
+        "preco": "R$ 34",
+        "preco_num": 34.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/29pdz6c"
+      },
+      {
+        "nome": "jogo de cama 600 fios",
+        "preco": "R$ 68",
+        "preco_num": 68.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1gBykuQ"
+      }
+    ],
+    "teste_reels": false
   }
 ]
