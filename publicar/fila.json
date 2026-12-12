@@ -2875,7 +2875,7 @@
     "tipo": "reels",
     "tema": "sala aconchegante da Shopee",
     "quando": "2026-12-12T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "a sala mais aconchegante pra receber o fim de ano 🛋️🤎\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-12-reels-a/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-12-reels-a/capa.jpg",
@@ -2930,7 +2930,10 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/escultura-vaso-tubo-vidro/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18203596522343982",
+    "link": "https://www.instagram.com/reel/Dg2odbju-Gg/",
+    "publicado_em": "2026-12-12T12:30-03:00"
   },
   {
     "id": "2026-12-12-carrossel",
