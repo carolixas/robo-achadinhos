@@ -3005,7 +3005,7 @@
     "tipo": "reels",
     "tema": "cantinho de leitura do Mercado Livre",
     "quando": "2026-12-12T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "um cantinho de leitura pra chamar de seu 📚🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-12-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-12-reels-b/capa.jpg",
@@ -3047,6 +3047,9 @@
         "link": "https://meli.la/2egwdrJ"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "17978608503190631",
+    "link": "https://www.instagram.com/reel/Dg3fMMMBYQ0/",
+    "publicado_em": "2026-12-12T20:30-03:00"
   }
 ]
