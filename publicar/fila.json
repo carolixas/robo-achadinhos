@@ -2869,5 +2869,178 @@
     "media_id": "18080741369769067",
     "link": "https://www.instagram.com/reel/Dg0-M0EhvCD/",
     "publicado_em": "2026-12-11T21:03-03:00"
+  },
+  {
+    "id": "2026-12-12-reels-a",
+    "tipo": "reels",
+    "tema": "sala aconchegante da Shopee",
+    "quando": "2026-12-12T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "a sala mais aconchegante pra receber o fim de ano 🛋️🤎\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-12-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-12-reels-a/capa.jpg",
+    "pasta_mac": "posts/56-reels-sala-shopee",
+    "produtos": [
+      {
+        "nome": "manta pro sofá 4,00 x 1,80 m",
+        "preco": "R$ 60",
+        "preco_num": 59.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1CfSxgIWI",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/manta-sofa-400x180/"
+      },
+      {
+        "nome": "capas de almofada de linho bordado",
+        "preco": "R$ 49",
+        "preco_num": 48.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8VBDaZNbvN",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/capas-almofada-linho-bordado/"
+      },
+      {
+        "nome": "vaso canelado com pezinhos",
+        "preco": "R$ 36",
+        "preco_num": 35.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5LEBoldaqA",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/vaso-canelado-pezinhos/"
+      },
+      {
+        "nome": "bandeja folha dourada 49 cm",
+        "preco": "R$ 28",
+        "preco_num": 27.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8po3zCi0ON",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bandeja-folha-dourada-49cm/"
+      },
+      {
+        "nome": "livros-caixa de linho bege (kit 2)",
+        "preco": "R$ 45",
+        "preco_num": 44.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/60Tsc0AOHN",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/livros-caixa-linho-bege-kit2/"
+      },
+      {
+        "nome": "escultura com vaso de tubo de vidro",
+        "preco": "R$ 29",
+        "preco_num": 29.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9KkKa8Jd8N",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/escultura-vaso-tubo-vidro/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-12-carrossel",
+    "tipo": "carrossel",
+    "tema": "closet organizado do Mercado Livre",
+    "quando": "2026-12-12T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "closet organizado sem gastar muito 👗✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-12-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-12-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-12-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-12-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-12-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-12-carrossel/06.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-12-carrossel/07.jpg"
+    ],
+    "pasta_mac": "posts/57-carrossel-closet-ml",
+    "produtos": [
+      {
+        "nome": "caixas organizadoras com tampa (kit 2)",
+        "preco": "R$ 30",
+        "preco_num": 30.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1JNUdwf"
+      },
+      {
+        "nome": "caixas dobráveis com alça de couro (kit 4)",
+        "preco": "R$ 66",
+        "preco_num": 65.89,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2DmK6Jg"
+      },
+      {
+        "nome": "closet aberto 2 divisórias",
+        "preco": "R$ 78",
+        "preco_num": 78.49,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/33jSjX3"
+      },
+      {
+        "nome": "sapateira 27 pares",
+        "preco": "R$ 100",
+        "preco_num": 100.11,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2JnQrEV"
+      },
+      {
+        "nome": "sapateira com cabideiro",
+        "preco": "R$ 53",
+        "preco_num": 52.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/15cqSee"
+      },
+      {
+        "nome": "organizador de bolsas pendurado",
+        "preco": "R$ 39",
+        "preco_num": 39.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1hKHYGA"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-reels-b",
+    "tipo": "reels",
+    "tema": "cantinho de leitura do Mercado Livre",
+    "quando": "2026-12-12T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "um cantinho de leitura pra chamar de seu 📚🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-12-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-12-reels-b/capa.jpg",
+    "pasta_mac": "posts/58-reels-leitura-ml",
+    "produtos": [
+      {
+        "nome": "poltrona decorativa com pés de madeira",
+        "preco": "R$ 219",
+        "preco_num": 219.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1DsVD3H"
+      },
+      {
+        "nome": "luminária de chão articulada",
+        "preco": "R$ 119",
+        "preco_num": 119.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1Rmm4ap"
+      },
+      {
+        "nome": "puff bouclé com pés de madeira",
+        "preco": "R$ 78",
+        "preco_num": 78.49,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1RcpnGH"
+      },
+      {
+        "nome": "prateleiras flutuantes (kit 4)",
+        "preco": "R$ 28",
+        "preco_num": 28.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2Eu6h8C"
+      },
+      {
+        "nome": "prateleira de canto modular",
+        "preco": "R$ 61",
+        "preco_num": 60.84,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2egwdrJ"
+      }
+    ],
+    "teste_reels": false
   }
 ]
