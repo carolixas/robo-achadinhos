@@ -3051,5 +3051,159 @@
     "media_id": "17978608503190631",
     "link": "https://www.instagram.com/reel/Dg3fMMMBYQ0/",
     "publicado_em": "2026-12-12T20:30-03:00"
+  },
+  {
+    "id": "2026-12-13-reels-a",
+    "tipo": "reels",
+    "tema": "banheiro de spa da Shopee",
+    "quando": "2026-12-13T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "transforma o banheiro num spa sem sair de casa 🛁🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-13-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-13-reels-a/capa.jpg",
+    "pasta_mac": "posts/59-reels-spa-shopee",
+    "produtos": [
+      {
+        "nome": "jogo de toalhas luxo (4 peças)",
+        "preco": "R$ 104",
+        "preco_num": 103.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/qlo3NQVET",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/jogo-toalhas-luxo-4pecas/"
+      },
+      {
+        "nome": "toalha roupão de secagem rápida",
+        "preco": "R$ 20",
+        "preco_num": 19.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4fyWcPuF4D",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/toalha-roupao-secagem-rapida/"
+      },
+      {
+        "nome": "tapete de banheiro efeito pedra",
+        "preco": "R$ 17",
+        "preco_num": 16.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6VQAnodiw2",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/tapete-banheiro-efeito-pedra/"
+      },
+      {
+        "nome": "tapete de banheiro bolinha",
+        "preco": "R$ 18",
+        "preco_num": 17.59,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/60TuCtfcwv",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/tapete-banheiro-bolinha/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-13-carrossel",
+    "tipo": "carrossel",
+    "tema": "amigo secreto até R$ 50 da Shopee",
+    "quando": "2026-12-13T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "amigo secreto resolvido gastando até R$ 50 🎁✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-13-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-13-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-13-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-13-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-13-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-13-carrossel/06.jpg"
+    ],
+    "pasta_mac": "posts/60-carrossel-amigo-secreto-shopee",
+    "produtos": [
+      {
+        "nome": "porta-joias de viagem mini",
+        "preco": "R$ 10",
+        "preco_num": 9.8,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/qlo3jQLY2",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-joias-viagem-mini/"
+      },
+      {
+        "nome": "necessaire com inicial",
+        "preco": "R$ 25",
+        "preco_num": 24.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/BW7GKFjIi",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/necessaire-inicial-personalizada/"
+      },
+      {
+        "nome": "kit spa facial (6 peças)",
+        "preco": "R$ 24",
+        "preco_num": 23.69,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8AYOnBPhl2",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-spa-facial-6pecas/"
+      },
+      {
+        "nome": "porta-retrato rústico de madeira",
+        "preco": "R$ 16",
+        "preco_num": 15.73,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3VmZERlRMe",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-retrato-rustico-madeira/"
+      },
+      {
+        "nome": "garrafa térmica de café 1 L",
+        "preco": "R$ 45",
+        "preco_num": 44.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/40ippXf1aV",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/garrafa-termica-cafe-cabo-madeira/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-reels-b",
+    "tipo": "reels",
+    "tema": "réveillon em casa do Mercado Livre",
+    "quando": "2026-12-13T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "réveillon em casa com cara de festa 🥂✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-13-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-13-reels-b/capa.jpg",
+    "pasta_mac": "posts/61-reels-reveillon-ml",
+    "produtos": [
+      {
+        "nome": "taças de champagne de cristal (kit 6)",
+        "preco": "R$ 75",
+        "preco_num": 74.95,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/19AgCxi"
+      },
+      {
+        "nome": "toalha de mesa redonda 2,20 m",
+        "preco": "R$ 55",
+        "preco_num": 55.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/17jVFoR"
+      },
+      {
+        "nome": "jogo americano dourado (kit 6)",
+        "preco": "R$ 41",
+        "preco_num": 40.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2waLhAT"
+      },
+      {
+        "nome": "velas de LED com chama (kit 3)",
+        "preco": "R$ 45",
+        "preco_num": 44.5,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/31bRP15"
+      },
+      {
+        "nome": "kit happy hour com petisqueira",
+        "preco": "R$ 43",
+        "preco_num": 42.99,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2zS9bAj"
+      }
+    ],
+    "teste_reels": false
   }
 ]
