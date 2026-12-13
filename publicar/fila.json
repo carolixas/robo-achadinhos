@@ -3168,7 +3168,7 @@
     "tipo": "reels",
     "tema": "réveillon em casa do Mercado Livre",
     "quando": "2026-12-13T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "réveillon em casa com cara de festa 🥂✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-13-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-13-reels-b/capa.jpg",
@@ -3210,6 +3210,9 @@
         "link": "https://meli.la/2zS9bAj"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18139139044655419",
+    "link": "https://www.instagram.com/reel/Dg6EBTxTsUt/",
+    "publicado_em": "2026-12-13T20:30-03:00"
   }
 ]
