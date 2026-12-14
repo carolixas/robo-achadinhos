@@ -3214,5 +3214,178 @@
     "media_id": "18139139044655419",
     "link": "https://www.instagram.com/reel/Dg6EBTxTsUt/",
     "publicado_em": "2026-12-13T20:30-03:00"
+  },
+  {
+    "id": "2026-12-14-reels-a",
+    "tipo": "reels",
+    "tema": "achados pra praia da Shopee",
+    "quando": "2026-12-14T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "tudo que eu levaria pra praia nesse verão 🏖️☀️\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-reels-a/capa.jpg",
+    "pasta_mac": "posts/62-reels-praia-shopee",
+    "produtos": [
+      {
+        "nome": "bolsa de praia de palha com zíper",
+        "preco": "R$ 34",
+        "preco_num": 34.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5AuooPj7Mh",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bolsa-praia-palha-ziper/"
+      },
+      {
+        "nome": "óculos de sol oval tartaruga",
+        "preco": "R$ 18",
+        "preco_num": 17.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2qWu28vzso",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/oculos-sol-oval-tartaruga/"
+      },
+      {
+        "nome": "canga saída de praia curta",
+        "preco": "R$ 30",
+        "preco_num": 29.92,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1Li6FBgdZG",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/canga-saida-praia-curta/"
+      },
+      {
+        "nome": "viseira turbante com proteção UV",
+        "preco": "R$ 19",
+        "preco_num": 18.88,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/LpZ3MNu6j",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/viseira-turbante-praia/"
+      },
+      {
+        "nome": "tapete de praia impermeável 2,10 x 2,00 m",
+        "preco": "R$ 33",
+        "preco_num": 32.96,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1BOg361wEc",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/tapete-praia-impermeavel/"
+      },
+      {
+        "nome": "mochila térmica 30 L",
+        "preco": "R$ 47",
+        "preco_num": 46.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/BW8r2KXm7",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mochila-termica-30l/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-14-carrossel",
+    "tipo": "carrossel",
+    "tema": "cozinha prática do Mercado Livre",
+    "quando": "2026-12-14T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "os achadinhos que deixam a cozinha bem mais prática 🔪🫒\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-carrossel/06.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-carrossel/07.jpg"
+    ],
+    "pasta_mac": "posts/63-carrossel-cozinha-ml",
+    "produtos": [
+      {
+        "nome": "mini processador elétrico 500 ml",
+        "preco": "R$ 68",
+        "preco_num": 67.71,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1fboQ4K"
+      },
+      {
+        "nome": "borrifador de azeite (galheteiro spray)",
+        "preco": "R$ 34",
+        "preco_num": 33.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2HSMcHJ"
+      },
+      {
+        "nome": "moedor elétrico de sal e pimenta",
+        "preco": "R$ 37",
+        "preco_num": 36.87,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2EJMCq3"
+      },
+      {
+        "nome": "afiador de facas manual",
+        "preco": "R$ 19",
+        "preco_num": 19.47,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1z1FpX1"
+      },
+      {
+        "nome": "escorredor retrátil de silicone",
+        "preco": "R$ 20",
+        "preco_num": 19.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2nNYr6q"
+      },
+      {
+        "nome": "jogo de facas Tramontina",
+        "preco": "R$ 39",
+        "preco_num": 39.37,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2afnXGX"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-reels-b",
+    "tipo": "reels",
+    "tema": "presentes pra ele até R$ 100 do Mercado Livre",
+    "quando": "2026-12-14T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "presente de Natal pra ele sem passar de R$ 100 🎁🖤\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-reels-b/capa.jpg",
+    "pasta_mac": "posts/64-reels-presentes-ele-ml",
+    "produtos": [
+      {
+        "nome": "carteira de couro com zíper",
+        "preco": "R$ 45",
+        "preco_num": 45.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1Pu4x1A"
+      },
+      {
+        "nome": "necessaire de couro masculina",
+        "preco": "R$ 26",
+        "preco_num": 25.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/22PKMXC"
+      },
+      {
+        "nome": "cinto de couro dupla face",
+        "preco": "R$ 25",
+        "preco_num": 24.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2FfGfHS"
+      },
+      {
+        "nome": "copo térmico de cerveja Stanley",
+        "preco": "R$ 88",
+        "preco_num": 87.98,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1sG9MXZ"
+      },
+      {
+        "nome": "relógio digital à prova d'água",
+        "preco": "R$ 58",
+        "preco_num": 57.7,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1QoWZq1"
+      }
+    ],
+    "teste_reels": false
   }
 ]
