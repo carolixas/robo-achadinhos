@@ -3220,7 +3220,7 @@
     "tipo": "reels",
     "tema": "achados pra praia da Shopee",
     "quando": "2026-12-15T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "tudo que eu levaria pra praia nesse verão 🏖️☀️\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-reels-a/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-reels-a/capa.jpg",
@@ -3275,7 +3275,10 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mochila-termica-30l/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18124800769983893",
+    "link": "https://www.instagram.com/reel/Dg-XzeTJUtm/",
+    "publicado_em": "2026-12-15T12:40-03:00"
   },
   {
     "id": "2026-12-14-carrossel",
