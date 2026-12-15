@@ -3285,7 +3285,7 @@
     "tipo": "carrossel",
     "tema": "cozinha prática do Mercado Livre",
     "quando": "2026-12-15T18:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "os achadinhos que deixam a cozinha bem mais prática 🔪🫒\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "imagens": [
       "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-carrossel/01.jpg",
@@ -3340,7 +3340,10 @@
         "loja": "Mercado Livre",
         "link": "https://meli.la/2afnXGX"
       }
-    ]
+    ],
+    "media_id": "17947976934094592",
+    "link": "https://www.instagram.com/p/Dg-8iyylyPx/",
+    "publicado_em": "2026-12-15T18:00-03:00"
   },
   {
     "id": "2026-12-14-reels-b",
