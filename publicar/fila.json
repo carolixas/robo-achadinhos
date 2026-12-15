@@ -3350,7 +3350,7 @@
     "tipo": "reels",
     "tema": "presentes pra ele até R$ 100 do Mercado Livre",
     "quando": "2026-12-15T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "presente de Natal pra ele sem passar de R$ 100 🎁🖤\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-14-reels-b/capa.jpg",
@@ -3392,6 +3392,9 @@
         "link": "https://meli.la/1QoWZq1"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18155696992652352",
+    "link": "https://www.instagram.com/reel/Dg_NsZ4M0aJ/",
+    "publicado_em": "2026-12-15T20:31-03:00"
   }
 ]
