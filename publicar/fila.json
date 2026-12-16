@@ -3402,7 +3402,7 @@
     "tipo": "reels",
     "tema": "decoração de réveillon da Shopee",
     "quando": "2026-12-16T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "réveillon em casa com cara de festa (e gastando pouco) ✨🥂\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-16-reels-a/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-16-reels-a/capa.jpg",
@@ -3441,7 +3441,10 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/cortina-led-estrelas/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18110992112208717",
+    "link": "https://www.instagram.com/reel/DhA7gAmi4P-/",
+    "publicado_em": "2026-12-16T12:30-03:00"
   },
   {
     "id": "2026-12-16-reels-b",
