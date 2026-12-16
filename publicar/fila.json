@@ -3396,5 +3396,173 @@
     "media_id": "18155696992652352",
     "link": "https://www.instagram.com/reel/Dg_NsZ4M0aJ/",
     "publicado_em": "2026-12-15T20:31-03:00"
+  },
+  {
+    "id": "2026-12-16-reels-a",
+    "tipo": "reels",
+    "tema": "decoração de réveillon da Shopee",
+    "quando": "2026-12-16T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "réveillon em casa com cara de festa (e gastando pouco) ✨🥂\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-16-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-16-reels-a/capa.jpg",
+    "pasta_mac": "posts/65-reels-reveillon-shopee",
+    "produtos": [
+      {
+        "nome": "balões Feliz Ano Novo 2027",
+        "preco": "R$ 25",
+        "preco_num": 24.8,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2Vu6p77sA8",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/baloes-feliz-ano-novo-2027/"
+      },
+      {
+        "nome": "kit decoração 2027 dourado",
+        "preco": "R$ 36",
+        "preco_num": 35.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1BOjEezkU6",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-decoracao-2027-dourado/"
+      },
+      {
+        "nome": "kit balões + cortinas 2027",
+        "preco": "R$ 29",
+        "preco_num": 29.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/40iubroxjJ",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-baloes-cortinas-2027/"
+      },
+      {
+        "nome": "cortina de LED estrelas",
+        "preco": "R$ 32",
+        "preco_num": 31.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6AnPBrBRYO",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/cortina-led-estrelas/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-16-reels-b",
+    "tipo": "reels",
+    "tema": "presentes pra ela até R$ 50 da Shopee",
+    "quando": "2026-12-16T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "presente de Natal pra ela sem passar de R$ 50 🎁🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-16-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-16-reels-b/capa.jpg",
+    "pasta_mac": "posts/67-reels-presentes-ela-shopee",
+    "produtos": [
+      {
+        "nome": "colar com inicial e pérolas",
+        "preco": "R$ 25",
+        "preco_num": 24.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2gDX1WzwSM",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/colar-inicial-perolas/"
+      },
+      {
+        "nome": "bolsa baú com lenço",
+        "preco": "R$ 43",
+        "preco_num": 42.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/gSSdqYMDz",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bolsa-bau-lenco/"
+      },
+      {
+        "nome": "kit relógio + joias (6 peças)",
+        "preco": "R$ 27",
+        "preco_num": 26.52,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7KzMa6zqNx",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-relogio-joias-dourado/"
+      },
+      {
+        "nome": "trio de argolas prata 925",
+        "preco": "R$ 19",
+        "preco_num": 18.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/50bRnqlmYZ",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/trio-argolas-prata-925/"
+      },
+      {
+        "nome": "bolsa que vira mochila",
+        "preco": "R$ 43",
+        "preco_num": 42.83,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1Li9R4Vos3",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bolsa-vira-mochila-nylon/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-16-carrossel",
+    "tipo": "carrossel",
+    "tema": "verão em casa da Shopee",
+    "quando": "2026-12-16T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "kit sobrevivência pro calorão do verão ☀️🍦\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-16-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-16-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-16-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-16-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-16-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-16-carrossel/06.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-16-carrossel/07.jpg"
+    ],
+    "pasta_mac": "posts/66-carrossel-verao-shopee",
+    "produtos": [
+      {
+        "nome": "mini climatizador USB",
+        "preco": "R$ 42",
+        "preco_num": 41.89,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3qPUPmb0Nj",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mini-climatizador-usb/"
+      },
+      {
+        "nome": "ventilador de mesa Mondial 30 cm",
+        "preco": "R$ 130",
+        "preco_num": 129.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6q35zKgNJ4",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/ventilador-mesa-mondial-30cm/"
+      },
+      {
+        "nome": "mini ventilador de mão",
+        "preco": "R$ 15",
+        "preco_num": 14.79,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4LLl0hZ6Ms",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mini-ventilador-mao/"
+      },
+      {
+        "nome": "boia rede de piscina",
+        "preco": "R$ 23",
+        "preco_num": 22.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1W1ZdWNDds",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/boia-rede-piscina/"
+      },
+      {
+        "nome": "forma de picolé de silicone",
+        "preco": "R$ 20",
+        "preco_num": 19.88,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2BHGQkcD95",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/forma-picole-silicone/"
+      },
+      {
+        "nome": "garrafa de água 2 L motivacional",
+        "preco": "R$ 30",
+        "preco_num": 29.89,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/40iuc6RIwb",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/garrafa-agua-2l-motivacional/"
+      }
+    ]
   }
 ]
