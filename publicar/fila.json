@@ -3579,7 +3579,7 @@
     "tipo": "reels",
     "tema": "mesa da ceia da Shopee",
     "quando": "2026-12-17T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "pra mesa da ceia ficar linda sem gastar muito 🎄🍽️\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-17-reels-a/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-17-reels-a/capa.jpg",
@@ -3626,7 +3626,10 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/rechaud-inox-2-5l/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18008763132010021",
+    "link": "https://www.instagram.com/reel/DhDgVjvxcGE/",
+    "publicado_em": "2026-12-17T12:30-03:00"
   },
   {
     "id": "2026-12-17-carrossel",
