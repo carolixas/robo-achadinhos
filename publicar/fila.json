@@ -3573,5 +3573,180 @@
     "media_id": "17895987672458987",
     "link": "https://www.instagram.com/p/DhBhSmLjZeJ/",
     "publicado_em": "2026-12-16T18:00-03:00"
+  },
+  {
+    "id": "2026-12-17-reels-a",
+    "tipo": "reels",
+    "tema": "mesa da ceia da Shopee",
+    "quando": "2026-12-17T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "pra mesa da ceia ficar linda sem gastar muito 🎄🍽️\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-17-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-17-reels-a/capa.jpg",
+    "pasta_mac": "posts/68-reels-ceia-shopee",
+    "produtos": [
+      {
+        "nome": "árvores de Natal de mesa (kit 3)",
+        "preco": "R$ 22",
+        "preco_num": 21.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5LEJnDx7Z8",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/arvores-natal-mesa-kit3/"
+      },
+      {
+        "nome": "travessa de cerâmica decorada",
+        "preco": "R$ 46",
+        "preco_num": 46.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4fyczzUiul",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/travessa-ceramica-decorada/"
+      },
+      {
+        "nome": "petisqueira giratória de bambu",
+        "preco": "R$ 39",
+        "preco_num": 38.89,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1BOkpaCZzs",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/petisqueira-giratoria-bambu-28cm/"
+      },
+      {
+        "nome": "taças de sobremesa (kit 6)",
+        "preco": "R$ 25",
+        "preco_num": 25.41,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/gSUEfVwdW",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/tacas-sobremesa-vidro-kit6/"
+      },
+      {
+        "nome": "rechaud de inox 2,5 L",
+        "preco": "R$ 69",
+        "preco_num": 69.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4B2MP6IcX9",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/rechaud-inox-2-5l/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-17-carrossel",
+    "tipo": "carrossel",
+    "tema": "carro organizado da Shopee",
+    "quando": "2026-12-17T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "carro organizado pras viagens de fim de ano 🚗✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-17-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-17-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-17-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-17-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-17-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-17-carrossel/06.jpg"
+    ],
+    "pasta_mac": "posts/69-carrossel-carro-shopee",
+    "produtos": [
+      {
+        "nome": "aspirador portátil 3 em 1",
+        "preco": "R$ 23",
+        "preco_num": 22.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9AR2MNNxot",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/aspirador-portatil-3em1/"
+      },
+      {
+        "nome": "porta-copos duplo 360° pro carro",
+        "preco": "R$ 25",
+        "preco_num": 24.98,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5Autb1CvlO",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-copos-duplo-360-carro/"
+      },
+      {
+        "nome": "ganchos de encosto de couro (kit 2)",
+        "preco": "R$ 10",
+        "preco_num": 10.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4LLmbUG6SB",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/ganchos-encosto-carro-couro/"
+      },
+      {
+        "nome": "rede organizadora entre os bancos",
+        "preco": "R$ 23",
+        "preco_num": 22.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1CnRXnepF",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/rede-organizadora-carro/"
+      },
+      {
+        "nome": "lixeira de couro pro carro",
+        "preco": "R$ 19",
+        "preco_num": 18.89,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/115KdMSnDj",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/lixeira-carro-couro/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-reels-b",
+    "tipo": "reels",
+    "tema": "quarto de hóspedes da Shopee",
+    "quando": "2026-12-17T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "quarto de hóspedes prontinho pras visitas de fim de ano 🛏️🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-17-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-17-reels-b/capa.jpg",
+    "pasta_mac": "posts/70-reels-hospedes-shopee",
+    "produtos": [
+      {
+        "nome": "jogo de lençol 400 fios",
+        "preco": "R$ 26",
+        "preco_num": 25.74,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2gDYcXx53X",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/jogo-lencol-400-fios/"
+      },
+      {
+        "nome": "travesseiros padrão hotel (kit 2)",
+        "preco": "R$ 50",
+        "preco_num": 49.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5qAaOU8jYc",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/travesseiros-padrao-hotel-kit2/"
+      },
+      {
+        "nome": "manta de microfibra cerejas",
+        "preco": "R$ 53",
+        "preco_num": 52.89,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1BOkpvLYej",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/manta-microfibra-cerejas/"
+      },
+      {
+        "nome": "cabide de porta 6 ganchos",
+        "preco": "R$ 20",
+        "preco_num": 19.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3VmfcDUH1j",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/cabide-porta-6-ganchos/"
+      },
+      {
+        "nome": "luz de cabeceira touch",
+        "preco": "R$ 49",
+        "preco_num": 48.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9fNIxYOOfZ",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/luz-cabeceira-touch-controle/"
+      },
+      {
+        "nome": "colchão de ar casal",
+        "preco": "R$ 120",
+        "preco_num": 119.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8VBLZGEwYH",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/colchao-ar-casal-aveludado/"
+      }
+    ],
+    "teste_reels": false
   }
 ]
