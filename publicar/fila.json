@@ -3757,5 +3757,172 @@
     "media_id": "18426497179153850",
     "link": "https://www.instagram.com/reel/DhEXZ9mThN0/",
     "publicado_em": "2026-12-17T20:31-03:00"
+  },
+  {
+    "id": "2026-12-18-reels-a",
+    "tipo": "reels",
+    "tema": "lembrancinhas de Natal da Shopee",
+    "quando": "2026-12-18T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "lembrancinhas de Natal fofas e baratinhas 🎄🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-18-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-18-reels-a/capa.jpg",
+    "pasta_mac": "posts/71-reels-lembrancinhas-shopee",
+    "produtos": [
+      {
+        "nome": "enfeite de Natal com nome",
+        "preco": "R$ 12",
+        "preco_num": 11.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7AfzZVcVN8",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/enfeite-natal-com-nome/"
+      },
+      {
+        "nome": "enfeite com os nomes da família",
+        "preco": "R$ 26",
+        "preco_num": 26.26,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7pvgMjZy1C",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/enfeite-nomes-familia-natal/"
+      },
+      {
+        "nome": "caixinhas de Natal pra doces (kit 10)",
+        "preco": "R$ 20",
+        "preco_num": 19.8,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7pvgMhEhw0",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/caixinhas-natal-doces-kit10/"
+      },
+      {
+        "nome": "mini tags Feliz Natal (kit 30)",
+        "preco": "R$ 20",
+        "preco_num": 19.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/AUwRXb4YWG",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mini-tags-feliz-natal-kit30/"
+      },
+      {
+        "nome": "etiquetas adesivas Feliz Natal",
+        "preco": "R$ 10",
+        "preco_num": 10.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8KrwxcCnun",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/etiquetas-adesivas-feliz-natal/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-18-carrossel",
+    "tipo": "carrossel",
+    "tema": "embalar presentes da Shopee",
+    "quando": "2026-12-18T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "tudo pra deixar os presentes lindos esse Natal 🎁🎀\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-18-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-18-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-18-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-18-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-18-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-18-carrossel/06.jpg"
+    ],
+    "pasta_mac": "posts/72-carrossel-embalagem-shopee",
+    "produtos": [
+      {
+        "nome": "laços prontos de cetim",
+        "preco": "R$ 10",
+        "preco_num": 9.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6VQImMugsd",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/lacos-prontos-cetim/"
+      },
+      {
+        "nome": "caixa de presente rígida magnética",
+        "preco": "R$ 27",
+        "preco_num": 26.6,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/50bUzcrCNC",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/caixa-presente-rigida-magnetica/"
+      },
+      {
+        "nome": "sacolas kraft com alça (50 un)",
+        "preco": "R$ 44",
+        "preco_num": 43.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/115MEFxY4s",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/sacolas-kraft-50un/"
+      },
+      {
+        "nome": "laços de cetim grandes (kit 10)",
+        "preco": "R$ 13",
+        "preco_num": 13.49,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5qAbz8xEEZ",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/lacos-cetim-grandes-kit10/"
+      },
+      {
+        "nome": "tags de laço pra presente",
+        "preco": "R$ 20",
+        "preco_num": 20.29,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6VQImOggT3",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/tags-laco-presente/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-reels-b",
+    "tipo": "reels",
+    "tema": "eletrônicos pra presentear da Shopee",
+    "quando": "2026-12-18T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "eletrônicos que viram presente perfeito (e baratinho) 🎁✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-18-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-18-reels-b/capa.jpg",
+    "pasta_mac": "posts/73-reels-eletronicos-shopee",
+    "produtos": [
+      {
+        "nome": "projetor astronauta galáxia",
+        "preco": "R$ 38",
+        "preco_num": 37.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5frBn410WI",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/projetor-astronauta-galaxia/"
+      },
+      {
+        "nome": "mini impressora térmica",
+        "preco": "R$ 50",
+        "preco_num": 49.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4qI4nXlhCA",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mini-impressora-termica-gatinho/"
+      },
+      {
+        "nome": "teclado + mouse bluetooth",
+        "preco": "R$ 45",
+        "preco_num": 44.78,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/LpfRHY2NR",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/teclado-mouse-bluetooth-colorido/"
+      },
+      {
+        "nome": "globo de luz giratório",
+        "preco": "R$ 28",
+        "preco_num": 28.3,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9KkU9nn356",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/globo-luz-giratorio-festa/"
+      },
+      {
+        "nome": "lâmpada caixa de som bluetooth",
+        "preco": "R$ 24",
+        "preco_num": 23.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3g67PPcXBR",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/lampada-caixa-som-bluetooth/"
+      }
+    ],
+    "teste_reels": false
   }
 ]
