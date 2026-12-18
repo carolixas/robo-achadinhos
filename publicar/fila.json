@@ -3882,7 +3882,7 @@
     "tipo": "reels",
     "tema": "eletrônicos pra presentear da Shopee",
     "quando": "2026-12-18T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "eletrônicos que viram presente perfeito (e baratinho) 🎁✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-18-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-18-reels-b/capa.jpg",
@@ -3929,6 +3929,9 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/lampada-caixa-som-bluetooth/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18459648784124163",
+    "link": "https://www.instagram.com/reel/DhG8DWMvS1o/",
+    "publicado_em": "2026-12-18T20:30-03:00"
   }
 ]
