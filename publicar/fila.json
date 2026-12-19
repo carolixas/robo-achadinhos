@@ -3933,5 +3933,154 @@
     "media_id": "18459648784124163",
     "link": "https://www.instagram.com/reel/DhG8DWMvS1o/",
     "publicado_em": "2026-12-18T20:30-03:00"
+  },
+  {
+    "id": "2026-12-19-reels-a",
+    "tipo": "reels",
+    "tema": "beleza pro réveillon da Shopee",
+    "quando": "2026-12-19T16:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "unhas, cílios e presilhas pra arrasar no réveillon ✨💅🏻\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-19-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-19-reels-a/capa.jpg",
+    "pasta_mac": "posts/74-reels-beleza-reveillon-shopee",
+    "produtos": [
+      {
+        "nome": "unhas postiças decoradas",
+        "preco": "R$ 13",
+        "preco_num": 12.59,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/AKd3LcjojF",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/unhas-posticas-decoradas-kit/"
+      },
+      {
+        "nome": "kit unhas prontas",
+        "preco": "R$ 13",
+        "preco_num": 12.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8VBPAFqnRw",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-unhas-prontas-glitter/"
+      },
+      {
+        "nome": "presilhas de estrela",
+        "preco": "R$ 14",
+        "preco_num": 13.59,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5LENOQpeVS",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/presilhas-estrela-coloridas/"
+      },
+      {
+        "nome": "cílios em tufos",
+        "preco": "R$ 19",
+        "preco_num": 18.98,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7Ag1ZloMUe",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/cilios-tufos-mink/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-19-carrossel",
+    "tipo": "carrossel",
+    "tema": "presentes pras crianças do Mercado Livre",
+    "quando": "2026-12-19T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "presentes que as crianças vão amar (e que não precisam de bateria) 🎨🧸\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-19-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-19-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-19-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-19-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-19-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-19-carrossel/06.jpg"
+    ],
+    "pasta_mac": "posts/75-carrossel-criancas-ml",
+    "produtos": [
+      {
+        "nome": "lousa mágica LCD",
+        "preco": "R$ 28",
+        "preco_num": 27.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2mpKuSt"
+      },
+      {
+        "nome": "kit massinha de modelar",
+        "preco": "R$ 50",
+        "preco_num": 49.99,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1aUH61b"
+      },
+      {
+        "nome": "kit de pintura 98 peças",
+        "preco": "R$ 49",
+        "preco_num": 48.61,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1nomVRc"
+      },
+      {
+        "nome": "quebra-cabeça floresta",
+        "preco": "R$ 23",
+        "preco_num": 23.49,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1kPsJR7"
+      },
+      {
+        "nome": "labirinto magnético",
+        "preco": "R$ 28",
+        "preco_num": 27.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/13nwCbc"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-reels-b",
+    "tipo": "reels",
+    "tema": "presentes pros pets do Mercado Livre",
+    "quando": "2026-12-19T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "porque os pets também merecem presente de Natal 🐶🐱🎄\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-19-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-19-reels-b/capa.jpg",
+    "pasta_mac": "posts/76-reels-pets-ml",
+    "produtos": [
+      {
+        "nome": "bandana de Natal pet",
+        "preco": "R$ 37",
+        "preco_num": 37.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1kvneJM"
+      },
+      {
+        "nome": "caminha pet",
+        "preco": "R$ 71",
+        "preco_num": 71.09,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1zP5bnh"
+      },
+      {
+        "nome": "kit 8 brinquedos pra gato",
+        "preco": "R$ 21",
+        "preco_num": 21.13,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2sFrKx4"
+      },
+      {
+        "nome": "comedouro lento",
+        "preco": "R$ 51",
+        "preco_num": 51.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2GSDzyS"
+      },
+      {
+        "nome": "brinquedo dispenser",
+        "preco": "R$ 60",
+        "preco_num": 59.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1nrkVCM"
+      }
+    ],
+    "teste_reels": false
   }
 ]
