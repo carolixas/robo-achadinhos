@@ -4091,5 +4091,164 @@
     "media_id": "18172453120424763",
     "link": "https://www.instagram.com/reel/DhJgxPNCuPk/",
     "publicado_em": "2026-12-19T20:30-03:00"
+  },
+  {
+    "id": "2026-12-20-reels-a",
+    "tipo": "reels",
+    "tema": "banheiro organizado da Shopee",
+    "quando": "2026-12-20T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "banheiro organizado e bonito gastando pouquinho 🛁✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-20-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-20-reels-a/capa.jpg",
+    "pasta_mac": "posts/77-reels-banheiro-shopee",
+    "produtos": [
+      {
+        "nome": "prateleira de canto",
+        "preco": "R$ 11",
+        "preco_num": 11.45,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8AYZx5j7Az",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/prateleira-de-canto-adesiva-pro-banheiro/"
+      },
+      {
+        "nome": "kit lavabo floral",
+        "preco": "R$ 50",
+        "preco_num": 49.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2VuDCgZYT3",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-lavabo-floral-com-dispenser-e-copo/"
+      },
+      {
+        "nome": "porta escova com tampa",
+        "preco": "R$ 30",
+        "preco_num": 29.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2gDdOzLijo",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-escova-de-dentes-com-tampa-adesivo/"
+      },
+      {
+        "nome": "saboneteira flip",
+        "preco": "R$ 10",
+        "preco_num": 10.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/W98p1OklA",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/saboneteira-de-parede-com-tampa-flip/"
+      },
+      {
+        "nome": "tapete que seca rápido",
+        "preco": "R$ 15",
+        "preco_num": 14.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6fjmAMW4gc",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/tapete-de-banheiro-de-secagem-rapida/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-20-carrossel",
+    "tipo": "carrossel",
+    "tema": "amigo secreto até R$ 35 da Shopee",
+    "quando": "2026-12-20T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "amigo secreto até R$ 35 que ninguém vai querer trocar 🎁🤭\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-20-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-20-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-20-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-20-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-20-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-20-carrossel/06.jpg"
+    ],
+    "pasta_mac": "posts/78-carrossel-amigo-secreto-shopee",
+    "produtos": [
+      {
+        "nome": "copo térmico 1,2L",
+        "preco": "R$ 35",
+        "preco_num": 34.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7fcJMLl2lV",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/copo-termico-1-2l-com-canudo-e-alca/"
+      },
+      {
+        "nome": "abajur recarregável",
+        "preco": "R$ 33",
+        "preco_num": 32.98,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6fjmAYnE5z",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/abajur-recarregavel-touch-sem-fio/"
+      },
+      {
+        "nome": "kit garrafa + xícaras",
+        "preco": "R$ 35",
+        "preco_num": 34.98,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2qX3bT3RZW",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-garrafa-termica-com-3-xicaras/"
+      },
+      {
+        "nome": "porta-retrato rústico",
+        "preco": "R$ 16",
+        "preco_num": 15.73,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8Ks09c81ja",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-retrato-rustico-de-madeira/"
+      },
+      {
+        "nome": "vela aromática",
+        "preco": "R$ 27",
+        "preco_num": 26.8,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7Ag2lSQ4Wc",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/vela-aromatica-de-cera-vegetal-200g/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-reels-b",
+    "tipo": "reels",
+    "tema": "presentes pra ele da Shopee",
+    "quando": "2026-12-20T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "presentes pra ele que ele vai usar de verdade 🎁🖤\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-20-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-20-reels-b/capa.jpg",
+    "pasta_mac": "posts/79-reels-presentes-ele-shopee",
+    "produtos": [
+      {
+        "nome": "garrafa de café",
+        "preco": "R$ 45",
+        "preco_num": 44.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7pvjYekPQW",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/garrafa-termica-de-cafe-com-cabo-de-madeira/"
+      },
+      {
+        "nome": "chaveiro multiferramenta",
+        "preco": "R$ 18",
+        "preco_num": 17.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1gL6DL74JJ",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/chaveiro-multiferramenta-floco-de-neve/"
+      },
+      {
+        "nome": "kit navalha clássica",
+        "preco": "R$ 16",
+        "preco_num": 15.74,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1LiFohrYV2",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-navalha-classica-com-laminas/"
+      },
+      {
+        "nome": "meia de Natal 3D",
+        "preco": "R$ 20",
+        "preco_num": 19.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3g6Ab2czbh",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/meia-de-natal-3d-divertida/"
+      }
+    ],
+    "teste_reels": false
   }
 ]
