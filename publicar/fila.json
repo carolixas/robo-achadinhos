@@ -4216,7 +4216,7 @@
     "tipo": "reels",
     "tema": "presentes pra ele da Shopee",
     "quando": "2026-12-20T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "presentes pra ele que ele vai usar de verdade 🎁🖤\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-20-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-20-reels-b/capa.jpg",
@@ -4255,6 +4255,9 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/meia-de-natal-3d-divertida/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "17936307429161476",
+    "link": "https://www.instagram.com/reel/DhMFpL1h96F/",
+    "publicado_em": "2026-12-20T20:30-03:00"
   }
 ]
