@@ -4265,7 +4265,7 @@
     "tipo": "reels",
     "tema": "cozinha organizada da Shopee",
     "quando": "2026-12-21T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "cozinha organizada e linda sem gastar muito 🫙✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-21-reels-a/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-21-reels-a/capa.jpg",
@@ -4312,7 +4312,10 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/pote-hermetico-2-5l-com-copo-dosador/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18664427674041430",
+    "link": "https://www.instagram.com/reel/DhNza1rKssP/",
+    "publicado_em": "2026-12-21T12:30-03:00"
   },
   {
     "id": "2026-12-21-carrossel",
