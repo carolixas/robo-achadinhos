@@ -4259,5 +4259,172 @@
     "media_id": "17936307429161476",
     "link": "https://www.instagram.com/reel/DhMFpL1h96F/",
     "publicado_em": "2026-12-20T20:30-03:00"
+  },
+  {
+    "id": "2026-12-21-reels-a",
+    "tipo": "reels",
+    "tema": "cozinha organizada da Shopee",
+    "quando": "2026-12-21T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "cozinha organizada e linda sem gastar muito 🫙✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-21-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-21-reels-a/capa.jpg",
+    "pasta_mac": "posts/80-reels-cozinha-shopee",
+    "produtos": [
+      {
+        "nome": "potes de vidro com bambu",
+        "preco": "R$ 45",
+        "preco_num": 44.51,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3LTLn8inen",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-potes-de-vidro-hermeticos-com-tampa-de-bambu/"
+      },
+      {
+        "nome": "porta-temperos giratório",
+        "preco": "R$ 44",
+        "preco_num": 44.49,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/qm0oWxX7J",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-temperos-giratorio-com-9-potes-de-vidro/"
+      },
+      {
+        "nome": "escorredor 2 andares",
+        "preco": "R$ 45",
+        "preco_num": 44.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/gSacEWx9l",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/escorredor-de-louca-de-2-andares/"
+      },
+      {
+        "nome": "kit 6 potes de tempero",
+        "preco": "R$ 18",
+        "preco_num": 17.93,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1BOrD8wGRP",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-6-potes-porta-temperos-200ml/"
+      },
+      {
+        "nome": "pote 2,5L com dosador",
+        "preco": "R$ 18",
+        "preco_num": 17.88,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4LLsyyezd5",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/pote-hermetico-2-5l-com-copo-dosador/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-21-carrossel",
+    "tipo": "carrossel",
+    "tema": "decoração de réveillon da Shopee",
+    "quando": "2026-12-21T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "decoração de réveillon baratinha pra receber 2027 em grande estilo 🥂✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-21-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-21-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-21-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-21-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-21-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-21-carrossel/06.jpg"
+    ],
+    "pasta_mac": "posts/81-carrossel-reveillon-shopee",
+    "produtos": [
+      {
+        "nome": "painel de mesa redondo",
+        "preco": "R$ 50",
+        "preco_num": 49.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/70Me9tmRrA",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/painel-de-mesa-redondo-feliz-ano-novo/"
+      },
+      {
+        "nome": "kit balões 2027",
+        "preco": "R$ 29",
+        "preco_num": 28.89,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5frGZRrWYm",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-baloes-2027-com-cortinas-metalizadas/"
+      },
+      {
+        "nome": "taças acrílicas kit 30",
+        "preco": "R$ 66",
+        "preco_num": 65.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/LpkDegDHk",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-30-tacas-de-champanhe-acrilicas/"
+      },
+      {
+        "nome": "cortina metalizada kit 4",
+        "preco": "R$ 10",
+        "preco_num": 9.98,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9pgpX95imj",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-4-cortinas-metalizadas-de-reveillon/"
+      },
+      {
+        "nome": "mini arco de mesa",
+        "preco": "R$ 24",
+        "preco_num": 24.14,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8fUs8yjgfM",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mini-arco-de-mesa-dourado-50cm/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-reels-b",
+    "tipo": "reels",
+    "tema": "kit praia da Shopee",
+    "quando": "2026-12-21T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "tudo pra praia nesse verão sem gastar muito 🏖️☀️\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-21-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-21-reels-b/capa.jpg",
+    "pasta_mac": "posts/82-reels-praia-shopee",
+    "produtos": [
+      {
+        "nome": "bolsa de praia listrada",
+        "preco": "R$ 33",
+        "preco_num": 32.8,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9fNPKzkiYm",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bolsa-de-praia-listrada-com-alca-de-corda/"
+      },
+      {
+        "nome": "cadeira de praia alta",
+        "preco": "R$ 72",
+        "preco_num": 71.95,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5VXqNMHIDQ",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/cadeira-de-praia-alta-dobravel/"
+      },
+      {
+        "nome": "bolsa térmica",
+        "preco": "R$ 28",
+        "preco_num": 27.98,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5frGZfprCR",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bolsa-termica-com-2-compartimentos/"
+      },
+      {
+        "nome": "capinha à prova d'água",
+        "preco": "R$ 16",
+        "preco_num": 15.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8AYbYEqQbP",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/capinha-de-celular-a-prova-d-agua/"
+      },
+      {
+        "nome": "kit 3 garrafas",
+        "preco": "R$ 30",
+        "preco_num": 29.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9fNPL25q5A",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-3-garrafas-de-agua-com-canudo/"
+      }
+    ],
+    "teste_reels": false
   }
 ]
