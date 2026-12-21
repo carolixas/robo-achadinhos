@@ -4384,7 +4384,7 @@
     "tipo": "reels",
     "tema": "kit praia da Shopee",
     "quando": "2026-12-21T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "tudo pra praia nesse verão sem gastar muito 🏖️☀️\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-21-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-21-reels-b/capa.jpg",
@@ -4431,6 +4431,9 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-3-garrafas-de-agua-com-canudo/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18120026714035347",
+    "link": "https://www.instagram.com/reel/DhOrLIoBAwo/",
+    "publicado_em": "2026-12-21T20:37-03:00"
   }
 ]
