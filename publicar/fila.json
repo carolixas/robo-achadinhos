@@ -4498,7 +4498,7 @@
     "tipo": "carrossel",
     "tema": "lavanderia organizada do Mercado Livre",
     "quando": "2026-12-22T18:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "lavanderia organizada até em apartamento pequeno 🧺✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "imagens": [
       "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-22-carrossel/01.jpg",
@@ -4547,7 +4547,10 @@
       }
     ],
     "erro": "17841400158670151/media: HTTP 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"At7jAn__WOthy_1QsJsPY3x\"}}",
-    "tentativas": 1
+    "tentativas": 1,
+    "media_id": "18125438854963629",
+    "link": "https://www.instagram.com/p/DhQ-LKsn8vb/",
+    "publicado_em": "2026-12-22T18:01-03:00"
   },
   {
     "id": "2026-12-22-reels-b",
