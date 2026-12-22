@@ -4435,5 +4435,162 @@
     "media_id": "18120026714035347",
     "link": "https://www.instagram.com/reel/DhOrLIoBAwo/",
     "publicado_em": "2026-12-21T20:37-03:00"
+  },
+  {
+    "id": "2026-12-22-reels-a",
+    "tipo": "reels",
+    "tema": "home office da Shopee",
+    "quando": "2026-12-22T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "home office bonito e organizado gastando pouquinho 💻✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-22-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-22-reels-a/capa.jpg",
+    "pasta_mac": "posts/83-reels-home-office-shopee",
+    "produtos": [
+      {
+        "nome": "luminária touch dourada",
+        "preco": "R$ 34",
+        "preco_num": 33.89,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7KzSxmkgkB",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/luminaria-touch-dourada-recarregavel/"
+      },
+      {
+        "nome": "luminária de mesa",
+        "preco": "R$ 22",
+        "preco_num": 21.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6AnVZdp874",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/luminaria-de-mesa-flexivel-recarregavel/"
+      },
+      {
+        "nome": "suporte de notebook",
+        "preco": "R$ 23",
+        "preco_num": 22.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3LTNO1AWTr",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/suporte-de-notebook-de-aluminio-dobravel/"
+      },
+      {
+        "nome": "organizador aramado",
+        "preco": "R$ 12",
+        "preco_num": 11.85,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/qm2PRjxvQ",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/organizador-de-mesa-aramado-3-divisoes/"
+      },
+      {
+        "nome": "desk pad de couro",
+        "preco": "R$ 20",
+        "preco_num": 19.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6VQP9qy3xj",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/desk-pad-de-couro-preto-grande/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-22-carrossel",
+    "tipo": "carrossel",
+    "tema": "lavanderia organizada do Mercado Livre",
+    "quando": "2026-12-22T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "lavanderia organizada até em apartamento pequeno 🧺✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-22-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-22-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-22-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-22-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-22-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-22-carrossel/06.jpg"
+    ],
+    "pasta_mac": "posts/84-carrossel-lavanderia-ml",
+    "produtos": [
+      {
+        "nome": "cesto de bambu 72L",
+        "preco": "R$ 58",
+        "preco_num": 57.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1XE3toT"
+      },
+      {
+        "nome": "varal de chão com abas",
+        "preco": "R$ 70",
+        "preco_num": 69.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2TMWPs1"
+      },
+      {
+        "nome": "potes pra sabão kit 3",
+        "preco": "R$ 46",
+        "preco_num": 45.89,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/191Hta5"
+      },
+      {
+        "nome": "carrinho organizador",
+        "preco": "R$ 40",
+        "preco_num": 40.29,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2wo3s1E"
+      },
+      {
+        "nome": "tábua de passar",
+        "preco": "R$ 115",
+        "preco_num": 114.99,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/25GwzKS"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-reels-b",
+    "tipo": "reels",
+    "tema": "presentes de autocuidado do Mercado Livre",
+    "quando": "2026-12-22T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "presentes de autocuidado pra ela relaxar 🛁🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-22-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-22-reels-b/capa.jpg",
+    "pasta_mac": "posts/85-reels-autocuidado-ml",
+    "produtos": [
+      {
+        "nome": "pantufa com laço",
+        "preco": "R$ 49",
+        "preco_num": 49.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1MJsNn9"
+      },
+      {
+        "nome": "kit spa chá branco",
+        "preco": "R$ 69",
+        "preco_num": 68.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2brtaz9"
+      },
+      {
+        "nome": "roupão plush",
+        "preco": "R$ 91",
+        "preco_num": 91.43,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1jqeGXe"
+      },
+      {
+        "nome": "difusor de aromas",
+        "preco": "R$ 58",
+        "preco_num": 57.89,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1baTcFV"
+      },
+      {
+        "nome": "almofada massageadora",
+        "preco": "R$ 118",
+        "preco_num": 118.17,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1rd9Dt3"
+      }
+    ],
+    "teste_reels": false
   }
 ]
