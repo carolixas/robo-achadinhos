@@ -4557,7 +4557,7 @@
     "tipo": "reels",
     "tema": "presentes de autocuidado do Mercado Livre",
     "quando": "2026-12-22T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "presentes de autocuidado pra ela relaxar 🛁🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-22-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-22-reels-b/capa.jpg",
@@ -4599,6 +4599,9 @@
         "link": "https://meli.la/1rd9Dt3"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18164175739511330",
+    "link": "https://www.instagram.com/reel/DhRPJLRt_Zd/",
+    "publicado_em": "2026-12-22T20:30-03:00"
   }
 ]
