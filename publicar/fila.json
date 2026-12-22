@@ -4545,7 +4545,9 @@
         "loja": "Mercado Livre",
         "link": "https://meli.la/25GwzKS"
       }
-    ]
+    ],
+    "erro": "17841400158670151/media: HTTP 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"At7jAn__WOthy_1QsJsPY3x\"}}",
+    "tentativas": 1
   },
   {
     "id": "2026-12-22-reels-b",
