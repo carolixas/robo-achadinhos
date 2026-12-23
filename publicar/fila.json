@@ -4719,7 +4719,7 @@
     "tipo": "reels",
     "tema": "kit churrasco da Shopee",
     "quando": "2026-12-23T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "tudo pro churrasco de fim de ano 🔥🥩\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-23-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-23-reels-b/capa.jpg",
@@ -4758,6 +4758,9 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-2-luvas-termicas-pra-churrasco-e-forno/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "17974819253964151",
+    "link": "https://www.instagram.com/reel/DhT05ObN1Xf/",
+    "publicado_em": "2026-12-23T20:38-03:00"
   }
 ]
