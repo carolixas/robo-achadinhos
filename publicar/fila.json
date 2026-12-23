@@ -4609,7 +4609,7 @@
     "tipo": "reels",
     "tema": "mala organizada da Shopee",
     "quando": "2026-12-23T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "mala organizada pras viagens de fim de ano ✈️🧳\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-23-reels-a/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-23-reels-a/capa.jpg",
@@ -4656,7 +4656,10 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-sacos-a-vacuo-pra-roupa-e-edredom/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "17975783199077872",
+    "link": "https://www.instagram.com/reel/DhS9GVnBO0z/",
+    "publicado_em": "2026-12-23T12:30-03:00"
   },
   {
     "id": "2026-12-23-carrossel",
