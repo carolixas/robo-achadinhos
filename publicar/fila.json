@@ -4603,5 +4603,155 @@
     "media_id": "18164175739511330",
     "link": "https://www.instagram.com/reel/DhRPJLRt_Zd/",
     "publicado_em": "2026-12-22T20:30-03:00"
+  },
+  {
+    "id": "2026-12-23-reels-a",
+    "tipo": "reels",
+    "tema": "mala organizada da Shopee",
+    "quando": "2026-12-23T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "mala organizada pras viagens de fim de ano ✈️🧳\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-23-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-23-reels-a/capa.jpg",
+    "pasta_mac": "posts/86-reels-mala-shopee",
+    "produtos": [
+      {
+        "nome": "kit organizador de mala",
+        "preco": "R$ 21",
+        "preco_num": 20.98,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/gSdo32IoB",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-organizador-de-mala-6-pecas/"
+      },
+      {
+        "nome": "nécessaire seco e molhado",
+        "preco": "R$ 25",
+        "preco_num": 24.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4fymZPZTKa",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/necessaire-de-viagem-com-separacao-seco-e-molhado/"
+      },
+      {
+        "nome": "almofada de pescoço",
+        "preco": "R$ 28",
+        "preco_num": 27.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/AKd9Jpid0y",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/almofada-de-pescoco-de-viagem-viscoelastica/"
+      },
+      {
+        "nome": "balança de mala",
+        "preco": "R$ 22",
+        "preco_num": 21.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6fjqx69iby",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/balanca-de-mala-digital-ate-50kg/"
+      },
+      {
+        "nome": "sacos a vácuo",
+        "preco": "R$ 17",
+        "preco_num": 16.95,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/qm40M1fTC",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-sacos-a-vacuo-pra-roupa-e-edredom/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-23-carrossel",
+    "tipo": "carrossel",
+    "tema": "presentes até R$ 35 da Shopee",
+    "quando": "2026-12-23T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "presentes até R$ 35 pra quem deixou pra última hora 🎁😅\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-23-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-23-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-23-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-23-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-23-carrossel/05.jpg"
+    ],
+    "pasta_mac": "posts/87-carrossel-presentes-35-shopee",
+    "produtos": [
+      {
+        "nome": "caixinha de som karaokê",
+        "preco": "R$ 34",
+        "preco_num": 33.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/60UAA0V1Ug",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/caixinha-de-som-karaoke-com-2-microfones/"
+      },
+      {
+        "nome": "caneca mixer",
+        "preco": "R$ 32",
+        "preco_num": 31.98,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4VfMNGRBZL",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/caneca-mixer-termica-que-mexe-sozinha/"
+      },
+      {
+        "nome": "copo térmico 5 em 1",
+        "preco": "R$ 28",
+        "preco_num": 27.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/gSdoC2vgC",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/copo-termico-5-em-1-porta-lata-e-long-neck/"
+      },
+      {
+        "nome": "kit escalda-pés",
+        "preco": "R$ 15",
+        "preco_num": 14.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6fjqxEfgTJ",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-escalda-pes-com-bacia-e-2-saches/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-reels-b",
+    "tipo": "reels",
+    "tema": "kit churrasco da Shopee",
+    "quando": "2026-12-23T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "tudo pro churrasco de fim de ano 🔥🥩\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-23-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-23-reels-b/capa.jpg",
+    "pasta_mac": "posts/88-reels-churrasco-shopee",
+    "produtos": [
+      {
+        "nome": "avental de lona",
+        "preco": "R$ 27",
+        "preco_num": 26.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4B2VycPCub",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/avental-de-lona-impermeavel-com-4-bolsos/"
+      },
+      {
+        "nome": "tábua de carne",
+        "preco": "R$ 22",
+        "preco_num": 22.29,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/gSdoAyvyP",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/tabua-de-carne-22x44-com-cabo/"
+      },
+      {
+        "nome": "kit 10 petisqueiras",
+        "preco": "R$ 20",
+        "preco_num": 19.96,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/40j5mIUIjW",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-10-petisqueiras-barquinha/"
+      },
+      {
+        "nome": "luvas térmicas",
+        "preco": "R$ 17",
+        "preco_num": 16.72,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6L70YbGxW7",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-2-luvas-termicas-pra-churrasco-e-forno/"
+      }
+    ],
+    "teste_reels": false
   }
 ]
