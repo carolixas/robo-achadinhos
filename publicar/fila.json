@@ -4762,5 +4762,164 @@
     "media_id": "17974819253964151",
     "link": "https://www.instagram.com/reel/DhT05ObN1Xf/",
     "publicado_em": "2026-12-23T20:38-03:00"
+  },
+  {
+    "id": "2026-12-24-reels-a",
+    "tipo": "reels",
+    "tema": "acessórios pro réveillon da Shopee",
+    "quando": "2026-12-24T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "acessórios dourados pra brilhar no réveillon ✨🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-24-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-24-reels-a/capa.jpg",
+    "pasta_mac": "posts/89-reels-acessorios-reveillon-shopee",
+    "produtos": [
+      {
+        "nome": "ear cuff de zircônia",
+        "preco": "R$ 17",
+        "preco_num": 16.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1W1mOQ52mS",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/brinco-ear-cuff-de-zirconia-3-pontos-de-luz/"
+      },
+      {
+        "nome": "conjunto gota dourado",
+        "preco": "R$ 15",
+        "preco_num": 14.86,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2LatNx1s5b",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/conjunto-gota-dourado-colar-pulseira-e-brincos/"
+      },
+      {
+        "nome": "presilha flor de pérola",
+        "preco": "R$ 17",
+        "preco_num": 16.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9ARDWWoJEG",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/presilha-de-cabelo-flor-de-perola/"
+      },
+      {
+        "nome": "brinco estrela",
+        "preco": "R$ 10",
+        "preco_num": 10.06,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/20y2zL38lV",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/brinco-estrela-dourado-com-zirconia/"
+      },
+      {
+        "nome": "bolsa branca com corrente",
+        "preco": "R$ 27",
+        "preco_num": 27.4,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9pguJzSzdK",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bolsa-branca-transversal-com-corrente/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-24-carrossel",
+    "tipo": "carrossel",
+    "tema": "verão em casa da Shopee",
+    "quando": "2026-12-24T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "tudo pra aguentar o calorão do verão ☀️🏖️\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-24-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-24-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-24-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-24-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-24-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-24-carrossel/06.jpg"
+    ],
+    "pasta_mac": "posts/90-carrossel-verao-shopee",
+    "produtos": [
+      {
+        "nome": "boia rede",
+        "preco": "R$ 24",
+        "preco_num": 23.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5LEUxgc42o",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/boia-rede-colchao-flutuante/"
+      },
+      {
+        "nome": "boia bote infantil",
+        "preco": "R$ 38",
+        "preco_num": 37.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/AUwb7BIOYr",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/boia-bote-infantil-com-cobertura-de-sol/"
+      },
+      {
+        "nome": "mochila térmica 18L",
+        "preco": "R$ 33",
+        "preco_num": 32.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1qecn5ocDx",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mochila-termica-cooler-18l-impermeavel/"
+      },
+      {
+        "nome": "guarda-sol gigante",
+        "preco": "R$ 68",
+        "preco_num": 68.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7VIzXgFnhX",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/guarda-sol-gigante-2-40m-com-protecao-uv/"
+      },
+      {
+        "nome": "mini climatizador",
+        "preco": "R$ 79",
+        "preco_num": 78.98,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9fNU7eqR03",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mini-climatizador-ventilador-e-umidificador/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-reels-b",
+    "tipo": "reels",
+    "tema": "organização pós-festas da Shopee",
+    "quando": "2026-12-24T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "pra guardar tudo direitinho depois das festas 📦✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-24-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-24-reels-b/capa.jpg",
+    "pasta_mac": "posts/91-reels-organizacao-shopee",
+    "produtos": [
+      {
+        "nome": "kit 5 caixas com tampa",
+        "preco": "R$ 76",
+        "preco_num": 76.43,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/50beZ6GSTB",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-5-caixas-organizadoras-com-tampa/"
+      },
+      {
+        "nome": "saco organizador",
+        "preco": "R$ 14",
+        "preco_num": 13.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2VuJaL7fmD",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/saco-organizador-com-visor-pra-cobertor/"
+      },
+      {
+        "nome": "cesto dobrável de tela",
+        "preco": "R$ 14",
+        "preco_num": 13.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/20y2zQ9Zn8",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/cesto-dobravel-de-tela-pra-roupa-e-brinquedos/"
+      },
+      {
+        "nome": "caixa com 24 divisórias",
+        "preco": "R$ 11",
+        "preco_num": 10.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4fyoAUHj99",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/caixa-organizadora-com-24-divisorias/"
+      }
+    ],
+    "teste_reels": false
   }
 ]
