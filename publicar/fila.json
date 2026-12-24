@@ -4887,7 +4887,7 @@
     "tipo": "reels",
     "tema": "organização pós-festas da Shopee",
     "quando": "2026-12-24T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "pra guardar tudo direitinho depois das festas 📦✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-24-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-24-reels-b/capa.jpg",
@@ -4926,6 +4926,9 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/caixa-organizadora-com-24-divisorias/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18114839324338127",
+    "link": "https://www.instagram.com/reel/DhWYxIth9NF/",
+    "publicado_em": "2026-12-24T20:30-03:00"
   }
 ]
