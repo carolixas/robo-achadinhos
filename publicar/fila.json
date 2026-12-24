@@ -4768,7 +4768,7 @@
     "tipo": "reels",
     "tema": "acessórios pro réveillon da Shopee",
     "quando": "2026-12-24T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "acessórios dourados pra brilhar no réveillon ✨🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-24-reels-a/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-24-reels-a/capa.jpg",
@@ -4815,7 +4815,10 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bolsa-branca-transversal-com-corrente/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18282960988305755",
+    "link": "https://www.instagram.com/reel/DhVh1H6ArvK/",
+    "publicado_em": "2026-12-24T12:30-03:00"
   },
   {
     "id": "2026-12-24-carrossel",
