@@ -4936,7 +4936,7 @@
     "tipo": "reels",
     "tema": "looks pro réveillon e verão da Shopee",
     "quando": "2026-12-25T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "looks pro réveillon e pro verão sem gastar muito 👗✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-25-reels-a/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-25-reels-a/capa.jpg",
@@ -4983,7 +4983,10 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/sandalia-de-tiras-com-detalhe-dourado/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "17972702763251467",
+    "link": "https://www.instagram.com/reel/DhYGu5qN44b/",
+    "publicado_em": "2026-12-25T12:30-03:00"
   },
   {
     "id": "2026-12-25-carrossel",
