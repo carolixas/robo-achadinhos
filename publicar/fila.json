@@ -4930,5 +4930,172 @@
     "media_id": "18114839324338127",
     "link": "https://www.instagram.com/reel/DhWYxIth9NF/",
     "publicado_em": "2026-12-24T20:30-03:00"
+  },
+  {
+    "id": "2026-12-25-reels-a",
+    "tipo": "reels",
+    "tema": "looks pro réveillon e verão da Shopee",
+    "quando": "2026-12-25T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "looks pro réveillon e pro verão sem gastar muito 👗✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-25-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-25-reels-a/capa.jpg",
+    "pasta_mac": "posts/92-reels-looks-reveillon-shopee",
+    "produtos": [
+      {
+        "nome": "vestido longo frente única",
+        "preco": "R$ 30",
+        "preco_num": 29.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3qPilbeb3C",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/vestido-longo-frente-unica-costas-nuas/"
+      },
+      {
+        "nome": "vestido assimétrico",
+        "preco": "R$ 68",
+        "preco_num": 67.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3BA1yNh8P8",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/vestido-assimetrico-que-nao-amassa/"
+      },
+      {
+        "nome": "conjunto cropped e short",
+        "preco": "R$ 40",
+        "preco_num": 40.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/40j8xvD9yn",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/conjunto-cropped-e-short-de-linho/"
+      },
+      {
+        "nome": "rasteira com tachas",
+        "preco": "R$ 43",
+        "preco_num": 42.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3BA1yOXaV1",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/rasteira-com-tachas-branca-preta-e-marrom/"
+      },
+      {
+        "nome": "sandália com detalhe dourado",
+        "preco": "R$ 50",
+        "preco_num": 49.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3LTSAhWxA4",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/sandalia-de-tiras-com-detalhe-dourado/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-25-carrossel",
+    "tipo": "carrossel",
+    "tema": "cantinho do café da Shopee",
+    "quando": "2026-12-25T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "pra montar o cantinho do café dos sonhos ☕🤎\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-25-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-25-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-25-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-25-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-25-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-25-carrossel/06.jpg"
+    ],
+    "pasta_mac": "posts/93-carrossel-cantinho-cafe-shopee",
+    "produtos": [
+      {
+        "nome": "aparador buffet retrô",
+        "preco": "R$ 90",
+        "preco_num": 89.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7Kzaw4i43A",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/aparador-buffet-retro-pro-cantinho-do-cafe/"
+      },
+      {
+        "nome": "bandeja de acrílico",
+        "preco": "R$ 25",
+        "preco_num": 24.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5frMx0oPQw",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bandeja-de-acrilico-retangular-grande/"
+      },
+      {
+        "nome": "moedor elétrico",
+        "preco": "R$ 33",
+        "preco_num": 32.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1D0CaS3J2",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/moedor-eletrico-de-cafe-graos-e-temperos/"
+      },
+      {
+        "nome": "xícaras de vidro kit 6",
+        "preco": "R$ 25",
+        "preco_num": 24.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/AUwcht5g98",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-6-xicaras-de-vidro-190ml/"
+      },
+      {
+        "nome": "kit decoração cantinho do café",
+        "preco": "R$ 13",
+        "preco_num": 13.49,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5qAn9Jnm5z",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-decoracao-cantinho-do-cafe-em-mdf/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-reels-b",
+    "tipo": "reels",
+    "tema": "treino em casa da Shopee",
+    "quando": "2026-12-25T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "tudo pra treinar em casa e começar 2027 com o pé direito 💪🏻\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-25-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-25-reels-b/capa.jpg",
+    "pasta_mac": "posts/94-reels-treino-casa-shopee",
+    "produtos": [
+      {
+        "nome": "tapete de yoga",
+        "preco": "R$ 28",
+        "preco_num": 28.41,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/LpqbN9D41",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/tapete-de-yoga-5mm-antiderrapante/"
+      },
+      {
+        "nome": "kit 5 mini bands",
+        "preco": "R$ 11",
+        "preco_num": 11.31,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4B2ZAQkvqM",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-5-mini-bands-de-treino/"
+      },
+      {
+        "nome": "corda de pular",
+        "preco": "R$ 14",
+        "preco_num": 13.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/70MkXd1MPx",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/corda-de-pular-ajustavel-com-rolamento/"
+      },
+      {
+        "nome": "par de caneleiras",
+        "preco": "R$ 22",
+        "preco_num": 22.07,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9KkfJvnbZC",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/par-de-caneleiras-de-1kg-a-5kg/"
+      },
+      {
+        "nome": "garrafa térmica 500ml",
+        "preco": "R$ 28",
+        "preco_num": 27.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1BOxawVURP",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/garrafa-termica-500ml-que-gela-por-48h/"
+      }
+    ],
+    "teste_reels": false
   }
 ]
