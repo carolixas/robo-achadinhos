@@ -5169,7 +5169,7 @@
     "tipo": "carrossel",
     "tema": "gadgets úteis da Shopee",
     "quando": "2026-12-26T18:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "gadgets baratinhos que facilitam o dia a dia 🔋💡\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "imagens": [
       "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-26-carrossel/01.jpg",
@@ -5212,7 +5212,10 @@
         "link": "https://s.shopee.com.br/5qAokE9weR",
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-pilhas-recarregaveis/"
       }
-    ]
+    ],
+    "media_id": "18129176096473903",
+    "link": "https://www.instagram.com/p/DhbVzFvpUPt/",
+    "publicado_em": "2026-12-26T18:40-03:00"
   },
   {
     "id": "2026-12-26-reels-b",
