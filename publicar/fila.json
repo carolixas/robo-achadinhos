@@ -5106,5 +5106,163 @@
     "media_id": "18016809327005561",
     "link": "https://www.instagram.com/reel/DhY9iXdTymO/",
     "publicado_em": "2026-12-25T20:30-03:00"
+  },
+  {
+    "id": "2026-12-26-reels-a",
+    "tipo": "reels",
+    "tema": "make pro réveillon da Shopee",
+    "quando": "2026-12-26T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "tudo pra fazer a make do réveillon em casa 💄✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-26-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-26-reels-a/capa.jpg",
+    "pasta_mac": "posts/95-reels-make-reveillon-shopee",
+    "produtos": [
+      {
+        "nome": "espelho LED oval",
+        "preco": "R$ 27",
+        "preco_num": 26.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1gLFmXdkIP",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/espelho-led-oval-touch-recarregavel/"
+      },
+      {
+        "nome": "espelho LED com bandeja",
+        "preco": "R$ 27",
+        "preco_num": 26.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1LiPNvf0yN",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/espelho-led-de-mesa-com-bandeja/"
+      },
+      {
+        "nome": "kit 13 pincéis",
+        "preco": "R$ 12",
+        "preco_num": 11.98,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8poQJgmXMt",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-13-pinceis-de-maquiagem-com-estojo/"
+      },
+      {
+        "nome": "paleta blush e iluminador",
+        "preco": "R$ 21",
+        "preco_num": 20.69,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6q3Lw1tkMd",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/paleta-de-blush-e-iluminador-ruby-rose/"
+      },
+      {
+        "nome": "luzes de camarim",
+        "preco": "R$ 35",
+        "preco_num": 34.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/gSiahhYKJ",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/luzes-de-camarim-com-10-lampadas/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-26-carrossel",
+    "tipo": "carrossel",
+    "tema": "gadgets úteis da Shopee",
+    "quando": "2026-12-26T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "gadgets baratinhos que facilitam o dia a dia 🔋💡\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-26-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-26-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-26-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-26-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-26-carrossel/05.jpg"
+    ],
+    "pasta_mac": "posts/96-carrossel-gadgets-shopee",
+    "produtos": [
+      {
+        "nome": "carregador portátil",
+        "preco": "R$ 37",
+        "preco_num": 36.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5VXyLcBDKL",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/carregador-portatil-com-cabos-embutidos/"
+      },
+      {
+        "nome": "luz LED com sensor",
+        "preco": "R$ 14",
+        "preco_num": 13.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5LEY9KflGt",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/luz-led-com-sensor-sem-fio-pra-armario/"
+      },
+      {
+        "nome": "fone sem fio X55",
+        "preco": "R$ 20",
+        "preco_num": 20.37,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/AAJnuCxRb8",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/fone-sem-fio-x55-com-visor-de-bateria/"
+      },
+      {
+        "nome": "pilhas recarregáveis",
+        "preco": "R$ 20",
+        "preco_num": 19.88,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5qAokE9weR",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-pilhas-recarregaveis/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-reels-b",
+    "tipo": "reels",
+    "tema": "mimos pros pets da Shopee",
+    "quando": "2026-12-26T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "mimos pros pets que eles vão amar 🐶🐱💛\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-26-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-26-reels-b/capa.jpg",
+    "pasta_mac": "posts/97-reels-pets-shopee",
+    "produtos": [
+      {
+        "nome": "tapete gelado pet",
+        "preco": "R$ 20",
+        "preco_num": 19.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/20y6BATH1Q",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/tapete-gelado-pet-60x90/"
+      },
+      {
+        "nome": "fonte de água pra gatos",
+        "preco": "R$ 43",
+        "preco_num": 42.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/AUweIvg50H",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/fonte-de-agua-pra-gatos-com-filtro-1-5l/"
+      },
+      {
+        "nome": "escova a vapor pet",
+        "preco": "R$ 12",
+        "preco_num": 11.88,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5VXyLkpyno",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/escova-a-vapor-pet-3-em-1/"
+      },
+      {
+        "nome": "caminha redonda sherpa",
+        "preco": "R$ 28",
+        "preco_num": 27.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1qefz1lnXv",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/caminha-redonda-sherpa-pra-caes-e-gatos/"
+      },
+      {
+        "nome": "arranhador com bolinha",
+        "preco": "R$ 32",
+        "preco_num": 31.6,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7KzcX89KVU",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/arranhador-pra-gatos-com-bolinha/"
+      }
+    ],
+    "teste_reels": false
   }
 ]
