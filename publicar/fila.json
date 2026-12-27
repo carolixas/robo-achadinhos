@@ -5222,7 +5222,7 @@
     "tipo": "reels",
     "tema": "mimos pros pets da Shopee",
     "quando": "2026-12-26T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "mimos pros pets que eles vão amar 🐶🐱💛\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-26-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-26-reels-b/capa.jpg",
@@ -5269,6 +5269,9 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/arranhador-pra-gatos-com-bolinha/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18021644813992665",
+    "link": "https://www.instagram.com/reel/DhbvOFZAHYw/",
+    "publicado_em": "2026-12-26T22:22-03:00"
   }
 ]
