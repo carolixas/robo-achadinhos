@@ -5273,5 +5273,155 @@
     "media_id": "18021644813992665",
     "link": "https://www.instagram.com/reel/DhbvOFZAHYw/",
     "publicado_em": "2026-12-26T22:22-03:00"
+  },
+  {
+    "id": "2026-12-27-reels-a",
+    "tipo": "reels",
+    "tema": "mesa posta de réveillon da Shopee",
+    "quando": "2026-12-27T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "mesa posta linda pro réveillon gastando pouco 🥂🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-27-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-27-reels-a/capa.jpg",
+    "pasta_mac": "posts/98-reels-mesa-posta-shopee",
+    "produtos": [
+      {
+        "nome": "sousplat de fibra",
+        "preco": "R$ 21",
+        "preco_num": 20.98,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9V48hzWirC",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/sousplat-de-fibra-kit-4-ou-6/"
+      },
+      {
+        "nome": "jogo americano metálico",
+        "preco": "R$ 20",
+        "preco_num": 19.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5VXzwecoiA",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/jogo-americano-metalico-redondo-38cm/"
+      },
+      {
+        "nome": "argola de guardanapo",
+        "preco": "R$ 17",
+        "preco_num": 16.79,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/AKdFhLkmRK",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/argola-de-guardanapo-perola-e-dourado-kit-6/"
+      },
+      {
+        "nome": "velas de LED",
+        "preco": "R$ 15",
+        "preco_num": 14.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1W1rB8IPua",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/velas-de-led-sem-chama-kit/"
+      },
+      {
+        "nome": "toalha redonda jacquard",
+        "preco": "R$ 27",
+        "preco_num": 26.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1W1rB8rXuq",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/toalha-de-mesa-redonda-jacquard-branca/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-27-carrossel",
+    "tipo": "carrossel",
+    "tema": "organização pra 2027 da Shopee",
+    "quando": "2026-12-27T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "pra começar 2027 organizada 📒✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-27-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-27-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-27-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-27-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-27-carrossel/05.jpg"
+    ],
+    "pasta_mac": "posts/99-carrossel-organizacao-2027-shopee",
+    "produtos": [
+      {
+        "nome": "agenda 2027",
+        "preco": "R$ 23",
+        "preco_num": 22.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/30qey4YFWA",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/agenda-2027-a5-ou-a6/"
+      },
+      {
+        "nome": "caderno de discos",
+        "preco": "R$ 26",
+        "preco_num": 25.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3BA5ANXcBD",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/caderno-de-discos-com-folhas-reposicionaveis/"
+      },
+      {
+        "nome": "kit 12 marca-textos",
+        "preco": "R$ 11",
+        "preco_num": 10.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8fV1iTr9uM",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-12-marca-textos-neon-e-pastel/"
+      },
+      {
+        "nome": "lousa branca 60x40",
+        "preco": "R$ 44",
+        "preco_num": 43.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2gDoZUCiAT",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/lousa-branca-60x40-com-pinceis-e-apagador/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-reels-b",
+    "tipo": "reels",
+    "tema": "cabelo no calor da Shopee",
+    "quando": "2026-12-27T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "piranhas e acessórios pra prender o cabelo no calorão 🌸☀️\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-27-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-27-reels-b/capa.jpg",
+    "pasta_mac": "posts/100-reels-cabelo-shopee",
+    "produtos": [
+      {
+        "nome": "piranha oval grande",
+        "preco": "R$ 13",
+        "preco_num": 12.84,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6L76w5TGep",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/piranha-de-cabelo-oval-grande/"
+      },
+      {
+        "nome": "kit piranhas foscas",
+        "preco": "R$ 17",
+        "preco_num": 17.45,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6AngjmTtzk",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-piranhas-de-cabelo-foscas/"
+      },
+      {
+        "nome": "piranha de flor",
+        "preco": "R$ 20",
+        "preco_num": 19.79,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5VXzwYWRLg",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/piranha-de-cabelo-de-flor-kit/"
+      },
+      {
+        "nome": "escova secadora",
+        "preco": "R$ 41",
+        "preco_num": 40.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3LTVMhsZhO",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/escova-secadora-3-em-1/"
+      }
+    ],
+    "teste_reels": false
   }
 ]
