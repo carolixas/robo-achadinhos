@@ -5279,7 +5279,7 @@
     "tipo": "reels",
     "tema": "mesa posta de réveillon da Shopee",
     "quando": "2026-12-27T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "mesa posta linda pro réveillon gastando pouco 🥂🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-27-reels-a/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-27-reels-a/capa.jpg",
@@ -5326,7 +5326,10 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/toalha-de-mesa-redonda-jacquard-branca/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18146158225621388",
+    "link": "https://www.instagram.com/reel/DhdQLyXhzBt/",
+    "publicado_em": "2026-12-27T12:30-03:00"
   },
   {
     "id": "2026-12-27-carrossel",
