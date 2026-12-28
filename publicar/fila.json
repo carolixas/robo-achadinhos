@@ -5432,5 +5432,163 @@
     "media_id": "18037839920914641",
     "link": "https://www.instagram.com/reel/DheIt5PxlSd/",
     "publicado_em": "2026-12-27T20:42-03:00"
+  },
+  {
+    "id": "2026-12-28-reels-a",
+    "tipo": "reels",
+    "tema": "quarto aconchegante da Shopee",
+    "quando": "2026-12-28T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "quarto aconchegante gastando pouquinho 🛏️🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-28-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-28-reels-a/capa.jpg",
+    "pasta_mac": "posts/101-reels-quarto-shopee",
+    "produtos": [
+      {
+        "nome": "jogo de lençol 400 fios",
+        "preco": "R$ 13",
+        "preco_num": 12.79,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3LTWxOXwaR",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/jogo-de-lencol-400-fios-com-fronhas/"
+      },
+      {
+        "nome": "manta de algodão",
+        "preco": "R$ 45",
+        "preco_num": 44.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8poTVVyvEe",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/manta-de-sofa-artesanal-de-algodao-3x1-80m/"
+      },
+      {
+        "nome": "cortina blackout",
+        "preco": "R$ 31",
+        "preco_num": 30.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/W9LaECeRb",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/cortina-blackout-2-20-x-1-30m/"
+      },
+      {
+        "nome": "capas de almofada",
+        "preco": "R$ 29",
+        "preco_num": 29.36,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9ARJu8basj",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-4-capas-de-almofada-45x45/"
+      },
+      {
+        "nome": "projetor de estrelas",
+        "preco": "R$ 27",
+        "preco_num": 27.49,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4fyuXsRvHt",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/projetor-de-estrelas-luz-noturna-giratoria/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-28-carrossel",
+    "tipo": "carrossel",
+    "tema": "acessórios de air fryer da Shopee",
+    "quando": "2026-12-28T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "pra quem tem air fryer e quer facilitar a vida 🍟✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-28-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-28-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-28-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-28-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-28-carrossel/05.jpg"
+    ],
+    "pasta_mac": "posts/102-carrossel-air-fryer-shopee",
+    "produtos": [
+      {
+        "nome": "forminhas de papel",
+        "preco": "R$ 15",
+        "preco_num": 14.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2BHZZIwgtU",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-100-forminhas-de-papel-pra-air-fryer/"
+      },
+      {
+        "nome": "tapete de silicone",
+        "preco": "R$ 13",
+        "preco_num": 12.8,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3g6NM5LiZo",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/tapete-de-silicone-reutilizavel-pra-air-fryer/"
+      },
+      {
+        "nome": "tapetes de silicone redondos",
+        "preco": "R$ 16",
+        "preco_num": 15.97,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3Vmx9mMLup",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-tapetes-de-silicone-redondos-pra-air-fryer-e-fogao/"
+      },
+      {
+        "nome": "pinça espátula dupla",
+        "preco": "R$ 18",
+        "preco_num": 17.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/60UI8LzhGV",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/pinca-espatula-dupla-de-inox/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-28-reels-b",
+    "tipo": "reels",
+    "tema": "look de praia da Shopee",
+    "quando": "2026-12-28T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "tudo pro look de praia nesse verão 👒🏖️\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-28-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-28-reels-b/capa.jpg",
+    "pasta_mac": "posts/103-reels-look-praia-shopee",
+    "produtos": [
+      {
+        "nome": "bolsa de palha grande",
+        "preco": "R$ 60",
+        "preco_num": 59.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2BHZZSbStV",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bolsa-de-palha-grande-pra-praia/"
+      },
+      {
+        "nome": "bolsa redonda de palha",
+        "preco": "R$ 26",
+        "preco_num": 25.8,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/20y9N9c6ES",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bolsa-redonda-de-palha-transversal/"
+      },
+      {
+        "nome": "viseira turbante",
+        "preco": "R$ 19",
+        "preco_num": 18.88,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3LTWxcax0e",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/viseira-turbante-com-protecao-solar/"
+      },
+      {
+        "nome": "óculos oval tartaruga",
+        "preco": "R$ 18",
+        "preco_num": 17.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5VY1XbBEz2",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/oculos-de-sol-oval-tartaruga-retro/"
+      },
+      {
+        "nome": "canga com pompom",
+        "preco": "R$ 23",
+        "preco_num": 23.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/30qgYzpxaN",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/canga-de-praia-com-pompom/"
+      }
+    ],
+    "teste_reels": false
   }
 ]
