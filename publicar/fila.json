@@ -5599,5 +5599,155 @@
     "media_id": "18004434567101832",
     "link": "https://www.instagram.com/reel/Dhg0wE4Sa5d/",
     "publicado_em": "2026-12-28T21:46-03:00"
+  },
+  {
+    "id": "2026-12-29-reels-a",
+    "tipo": "reels",
+    "tema": "drinks de réveillon da Shopee",
+    "quando": "2026-12-29T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "tudo pra montar o bar de réveillon em casa 🍹🥂\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-29-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-29-reels-a/capa.jpg",
+    "pasta_mac": "posts/104-reels-drinks-shopee",
+    "produtos": [
+      {
+        "nome": "copos canelados",
+        "preco": "R$ 40",
+        "preco_num": 39.77,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2qXHxOr4qg",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-6-copos-canelados-de-vidro-grosso/"
+      },
+      {
+        "nome": "kit caipirinha",
+        "preco": "R$ 39",
+        "preco_num": 38.88,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/60UJjD0wZK",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-caipirinha-com-coqueteleira-inox-4-pecas/"
+      },
+      {
+        "nome": "pegadores de gelo",
+        "preco": "R$ 18",
+        "preco_num": 17.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/30qi9hqRVh",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-4-pegadores-de-gelo-dourados/"
+      },
+      {
+        "nome": "abridor de vinho elétrico",
+        "preco": "R$ 36",
+        "preco_num": 35.88,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1gLKZIGi4r",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/abridor-de-vinho-eletrico-automatico/"
+      },
+      {
+        "nome": "formas de gelo com tampa",
+        "preco": "R$ 19",
+        "preco_num": 18.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4VfVwSOb3F",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/formas-de-gelo-de-silicone-com-tampa/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-29-carrossel",
+    "tipo": "carrossel",
+    "tema": "moda praia da Shopee",
+    "quando": "2026-12-29T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "moda praia pra ele e pra ela nesse verão 👙🩳\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-29-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-29-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-29-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-29-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-29-carrossel/05.jpg"
+    ],
+    "pasta_mac": "posts/105-carrossel-moda-praia-shopee",
+    "produtos": [
+      {
+        "nome": "maiô frente única",
+        "preco": "R$ 80",
+        "preco_num": 79.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5qAtX4SKwQ",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/maio-frente-unica-com-argola-dourada/"
+      },
+      {
+        "nome": "maiô com saída",
+        "preco": "R$ 80",
+        "preco_num": 79.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7fcXiRLMDr",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/maio-com-saia-de-babado-combinando/"
+      },
+      {
+        "nome": "bermuda de praia",
+        "preco": "R$ 36",
+        "preco_num": 35.87,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2gDrlHVCHb",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bermuda-de-praia-masculina-secagem-rapida/"
+      },
+      {
+        "nome": "short de linho",
+        "preco": "R$ 26",
+        "preco_num": 26.45,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3g6Ox7ROFp",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/short-de-linho-masculino-com-cordao/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-reels-b",
+    "tipo": "reels",
+    "tema": "noite de sono da Shopee",
+    "quando": "2026-12-29T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "pra dormir melhor em 2027 😴🌙\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-29-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-29-reels-b/capa.jpg",
+    "pasta_mac": "posts/106-reels-sono-shopee",
+    "produtos": [
+      {
+        "nome": "máscara 3D de dormir",
+        "preco": "R$ 22",
+        "preco_num": 21.91,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/115dm2kJeM",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mascara-3d-de-dormir-que-bloqueia-a-luz/"
+      },
+      {
+        "nome": "almofada em H",
+        "preco": "R$ 39",
+        "preco_num": 39.46,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1BP3yLjgJP",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/almofada-em-h-com-apoio-pro-pescoco/"
+      },
+      {
+        "nome": "máscara com fone bluetooth",
+        "preco": "R$ 26",
+        "preco_num": 26.5,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/BWWmVnULF",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mascara-de-dormir-com-fone-bluetooth/"
+      },
+      {
+        "nome": "protetor de ouvido",
+        "preco": "R$ 11",
+        "preco_num": 11.09,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5VY38KSmTs",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/protetor-de-ouvido-de-silicone/"
+      }
+    ],
+    "teste_reels": false
   }
 ]
