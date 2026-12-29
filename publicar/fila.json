@@ -5715,7 +5715,7 @@
     "tipo": "reels",
     "tema": "noite de sono da Shopee",
     "quando": "2026-12-29T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "pra dormir melhor em 2027 😴🌙\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-29-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-29-reels-b/capa.jpg",
@@ -5754,6 +5754,9 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/protetor-de-ouvido-de-silicone/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18160392310528006",
+    "link": "https://www.instagram.com/reel/DhjQxdKv2KI/",
+    "publicado_em": "2026-12-29T20:30-03:00"
   }
 ]
