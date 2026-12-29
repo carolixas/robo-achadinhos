@@ -5495,7 +5495,7 @@
     "tipo": "carrossel",
     "tema": "acessórios de air fryer da Shopee",
     "quando": "2026-12-28T18:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "pra quem tem air fryer e quer facilitar a vida 🍟✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "imagens": [
       "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-28-carrossel/01.jpg",
@@ -5538,14 +5538,17 @@
         "link": "https://s.shopee.com.br/60UI8LzhGV",
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/pinca-espatula-dupla-de-inox/"
       }
-    ]
+    ],
+    "media_id": "18121664663163771",
+    "link": "https://www.instagram.com/p/Dhg0uL5iUGy/",
+    "publicado_em": "2026-12-28T21:46-03:00"
   },
   {
     "id": "2026-12-28-reels-b",
     "tipo": "reels",
     "tema": "look de praia da Shopee",
     "quando": "2026-12-28T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "tudo pro look de praia nesse verão 👒🏖️\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-28-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-28-reels-b/capa.jpg",
@@ -5592,6 +5595,9 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/canga-de-praia-com-pompom/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18004434567101832",
+    "link": "https://www.instagram.com/reel/Dhg0wE4Sa5d/",
+    "publicado_em": "2026-12-28T21:46-03:00"
   }
 ]
