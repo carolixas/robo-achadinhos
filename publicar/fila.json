@@ -5764,7 +5764,7 @@
     "tipo": "reels",
     "tema": "geladeira organizada da Shopee",
     "quando": "2026-12-30T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "geladeira organizada pra começar 2027 do jeito certo 🥚🥦\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-30-reels-a/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-30-reels-a/capa.jpg",
@@ -5811,7 +5811,10 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/gaveta-porta-ovos-de-acrilico-32-ovos/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "17972446779233007",
+    "link": "https://www.instagram.com/reel/DhlUeG3vAWT/",
+    "publicado_em": "2026-12-30T15:41-03:00"
   },
   {
     "id": "2026-12-30-carrossel",
