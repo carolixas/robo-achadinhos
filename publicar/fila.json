@@ -5758,5 +5758,163 @@
     "media_id": "18160392310528006",
     "link": "https://www.instagram.com/reel/DhjQxdKv2KI/",
     "publicado_em": "2026-12-29T20:30-03:00"
+  },
+  {
+    "id": "2026-12-30-reels-a",
+    "tipo": "reels",
+    "tema": "geladeira organizada da Shopee",
+    "quando": "2026-12-30T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "geladeira organizada pra começar 2027 do jeito certo 🥚🥦\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-30-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-30-reels-a/capa.jpg",
+    "pasta_mac": "posts/107-reels-geladeira-shopee",
+    "produtos": [
+      {
+        "nome": "potes com escorredor",
+        "preco": "R$ 35",
+        "preco_num": 34.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1LiVlWRwoy",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-potes-hermeticos-com-escorredor-pra-geladeira/"
+      },
+      {
+        "nome": "kit 7 organizadores",
+        "preco": "R$ 36",
+        "preco_num": 35.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2Lb2xM6syR",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-7-organizadores-de-acrilico-multiuso/"
+      },
+      {
+        "nome": "kit 3 potes 700ml",
+        "preco": "R$ 15",
+        "preco_num": 14.85,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/20yCYkPPTA",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-3-potes-de-geladeira-700ml-com-trava/"
+      },
+      {
+        "nome": "porta-ovos rolante",
+        "preco": "R$ 13",
+        "preco_num": 12.96,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2gDtLywTxz",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-ovos-rolante-4-andares/"
+      },
+      {
+        "nome": "gaveta porta-ovos",
+        "preco": "R$ 29",
+        "preco_num": 28.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2BHcl37WJM",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/gaveta-porta-ovos-de-acrilico-32-ovos/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-30-carrossel",
+    "tipo": "carrossel",
+    "tema": "cantinho verde da Shopee",
+    "quando": "2026-12-30T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "pra montar um cantinho verde lindo em casa 🪴🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-30-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-30-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-30-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-30-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-30-carrossel/05.jpg"
+    ],
+    "pasta_mac": "posts/108-carrossel-plantas-shopee",
+    "produtos": [
+      {
+        "nome": "vaso nórdico com pé",
+        "preco": "R$ 77",
+        "preco_num": 76.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9ph3tB43sz",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/vaso-nordico-com-pe-de-madeira/"
+      },
+      {
+        "nome": "kit 3 cachepôs",
+        "preco": "R$ 22",
+        "preco_num": 21.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/AAJuHn2nD1",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-3-cachepos-com-suporte-pra-suculentas/"
+      },
+      {
+        "nome": "suporte com rodinhas",
+        "preco": "R$ 22",
+        "preco_num": 21.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/AUwkgP1WX3",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/suporte-de-plantas-com-rodinhas-40x40/"
+      },
+      {
+        "nome": "regador com bico chuveiro",
+        "preco": "R$ 18",
+        "preco_num": 17.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1LiVlXwp7x",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/regador-com-bico-chuveiro-removivel/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-reels-b",
+    "tipo": "reels",
+    "tema": "closet organizado da Shopee",
+    "quando": "2026-12-30T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "closet organizado gastando pouquinho 👚👟\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-30-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-30-reels-b/capa.jpg",
+    "pasta_mac": "posts/109-reels-closet-shopee",
+    "produtos": [
+      {
+        "nome": "kit colmeias organizadoras",
+        "preco": "R$ 20",
+        "preco_num": 19.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4qINw14YGr",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-colmeias-organizadoras-p-m-g-e-gg/"
+      },
+      {
+        "nome": "organizador 24 divisórias",
+        "preco": "R$ 18",
+        "preco_num": 18.33,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1D8B8Mx4y",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/organizador-de-gaveta-com-24-divisorias/"
+      },
+      {
+        "nome": "sapateira 9 andares",
+        "preco": "R$ 40",
+        "preco_num": 39.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6AnlWTPsGj",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/sapateira-9-andares-de-metal/"
+      },
+      {
+        "nome": "arara multiuso",
+        "preco": "R$ 40",
+        "preco_num": 40.48,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/9V4DUbDBVR",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/arara-multiuso-com-sapateira-e-cabideiro/"
+      },
+      {
+        "nome": "colmeia transparente",
+        "preco": "R$ 21",
+        "preco_num": 20.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/W9Om42hdy",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/colmeia-organizadora-transparente/"
+      }
+    ],
+    "teste_reels": false
   }
 ]
