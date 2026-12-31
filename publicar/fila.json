@@ -5925,5 +5925,147 @@
     "media_id": "17975847519234583",
     "link": "https://www.instagram.com/reel/Dhl8EmOBFXi/",
     "publicado_em": "2026-12-30T21:25-03:00"
+  },
+  {
+    "id": "2026-12-31-reels-a",
+    "tipo": "reels",
+    "tema": "papelaria fofa da Shopee",
+    "quando": "2026-12-31T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "papelaria fofa pra começar 2027 organizada ✏️🎀\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-31-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-31-reels-a/capa.jpg",
+    "pasta_mac": "posts/110-reels-papelaria-shopee",
+    "produtos": [
+      {
+        "nome": "kit 60 marcadores",
+        "preco": "R$ 31",
+        "preco_num": 30.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5frWWJimpk",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-60-marcadores-ponta-dupla-com-estojo/"
+      },
+      {
+        "nome": "estojo box",
+        "preco": "R$ 20",
+        "preco_num": 19.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6L7DJXgFTw",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/estojo-escolar-box-varias-cores/"
+      },
+      {
+        "nome": "mochila impermeável",
+        "preco": "R$ 40",
+        "preco_num": 39.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5LEg7hk3Vi",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/mochila-impermeavel-grande-pra-notebook/"
+      },
+      {
+        "nome": "livro de colorir A5",
+        "preco": "R$ 20",
+        "preco_num": 19.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5frWWLQF1y",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/livro-de-colorir-a5-capa-dura-com-canetinhas/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2026-12-31-carrossel",
+    "tipo": "carrossel",
+    "tema": "faxina pós-festa do Mercado Livre",
+    "quando": "2026-12-31T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "pra faxina do pós-festa ser bem mais rápida 🧽✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-31-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-31-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-31-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-31-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-31-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-31-carrossel/06.jpg"
+    ],
+    "pasta_mac": "posts/111-carrossel-faxina-ml",
+    "produtos": [
+      {
+        "nome": "mop giratório inox",
+        "preco": "R$ 47",
+        "preco_num": 47.05,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2Vq2uJZ"
+      },
+      {
+        "nome": "escova elétrica 12 em 1",
+        "preco": "R$ 60",
+        "preco_num": 59.95,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1s8Qv4y"
+      },
+      {
+        "nome": "rodo mágico",
+        "preco": "R$ 45",
+        "preco_num": 45.49,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2TUaUHL"
+      },
+      {
+        "nome": "aspirador portátil sem fio",
+        "preco": "R$ 119",
+        "preco_num": 119.0,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1TjGWZv"
+      },
+      {
+        "nome": "rodo limpa-vidro",
+        "preco": "R$ 23",
+        "preco_num": 22.71,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2jmYQdL"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-reels-b",
+    "tipo": "reels",
+    "tema": "férias na praia com as crianças do Mercado Livre",
+    "quando": "2026-12-31T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "pra curtir as férias na praia com as crianças 🏖️🪣\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-31-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-31-reels-b/capa.jpg",
+    "pasta_mac": "posts/112-reels-praia-criancas-ml",
+    "produtos": [
+      {
+        "nome": "kit praia com carriola",
+        "preco": "R$ 50",
+        "preco_num": 49.9,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1sXpN4U"
+      },
+      {
+        "nome": "kit castelo de areia",
+        "preco": "R$ 40",
+        "preco_num": 39.99,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/331hcxx"
+      },
+      {
+        "nome": "forma de castelinho",
+        "preco": "R$ 38",
+        "preco_num": 37.99,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1msChLW"
+      },
+      {
+        "nome": "boia colete infantil",
+        "preco": "R$ 62",
+        "preco_num": 62.5,
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2XjsxZt"
+      }
+    ],
+    "teste_reels": false
   }
 ]
