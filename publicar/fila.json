@@ -5821,7 +5821,7 @@
     "tipo": "carrossel",
     "tema": "cantinho verde da Shopee",
     "quando": "2026-12-30T18:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "pra montar um cantinho verde lindo em casa 🪴🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "imagens": [
       "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-30-carrossel/01.jpg",
@@ -5864,14 +5864,17 @@
         "link": "https://s.shopee.com.br/1LiVlXwp7x",
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/regador-com-bico-chuveiro-removivel/"
       }
-    ]
+    ],
+    "media_id": "18006678383813156",
+    "link": "https://www.instagram.com/p/Dhl771RIEFg/",
+    "publicado_em": "2026-12-30T21:25-03:00"
   },
   {
     "id": "2026-12-30-reels-b",
     "tipo": "reels",
     "tema": "closet organizado da Shopee",
     "quando": "2026-12-30T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "closet organizado gastando pouquinho 👚👟\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-30-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-30-reels-b/capa.jpg",
@@ -5918,6 +5921,9 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/colmeia-organizadora-transparente/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "17975847519234583",
+    "link": "https://www.instagram.com/reel/Dhl8EmOBFXi/",
+    "publicado_em": "2026-12-30T21:25-03:00"
   }
 ]
