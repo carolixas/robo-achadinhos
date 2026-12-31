@@ -5931,7 +5931,7 @@
     "tipo": "reels",
     "tema": "papelaria fofa da Shopee",
     "quando": "2026-12-31T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "papelaria fofa pra começar 2027 organizada ✏️🎀\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-31-reels-a/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2026-12-31-reels-a/capa.jpg",
@@ -5970,7 +5970,10 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/livro-de-colorir-a5-capa-dura-com-canetinhas/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "17989764962902019",
+    "link": "https://www.instagram.com/reel/DhnkinBghyD/",
+    "publicado_em": "2026-12-31T12:40-03:00"
   },
   {
     "id": "2026-12-31-carrossel",
