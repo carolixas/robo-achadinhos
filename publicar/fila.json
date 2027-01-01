@@ -6076,5 +6076,172 @@
     "media_id": "18040482227666027",
     "link": "https://www.instagram.com/reel/Dhovzf_h0fs/",
     "publicado_em": "2026-12-31T23:37-03:00"
+  },
+  {
+    "id": "2027-01-01-reels-a",
+    "tipo": "reels",
+    "tema": "marmitas da Shopee",
+    "quando": "2027-01-01T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "tudo pra levar marmita em 2027 🍱✨\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-01-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-01-reels-a/capa.jpg",
+    "pasta_mac": "posts/113-reels-marmitas-shopee",
+    "produtos": [
+      {
+        "nome": "potes de vidro herméticos",
+        "preco": "R$ 28",
+        "preco_num": 27.89,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5LEhiakMCN",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/potes-de-vidro-hermeticos-pra-marmita/"
+      },
+      {
+        "nome": "bolsa térmica de mão",
+        "preco": "R$ 15",
+        "preco_num": 14.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6VQf6jxa9b",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bolsa-termica-de-mao-pra-marmita/"
+      },
+      {
+        "nome": "bolsa térmica grande",
+        "preco": "R$ 21",
+        "preco_num": 20.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5VY7uu1OBR",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bolsa-termica-grande-com-alca-ajustavel/"
+      },
+      {
+        "nome": "garrafa motivacional",
+        "preco": "R$ 30",
+        "preco_num": 29.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/70MvhfqwZq",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/garrafa-de-agua-motivacional-com-marcador-de-horario/"
+      },
+      {
+        "nome": "marmita elétrica",
+        "preco": "R$ 52",
+        "preco_num": 51.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2gDwXicAaj",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/marmita-eletrica-bivolt-pra-carro-e-tomada/"
+      }
+    ],
+    "teste_reels": false
+  },
+  {
+    "id": "2027-01-01-carrossel",
+    "tipo": "carrossel",
+    "tema": "sala aconchegante da Shopee",
+    "quando": "2027-01-01T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "sala aconchegante gastando pouquinho 🛋️🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-01-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-01-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-01-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-01-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-01-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-01-carrossel/06.jpg"
+    ],
+    "pasta_mac": "posts/114-carrossel-sala-shopee",
+    "produtos": [
+      {
+        "nome": "tapete de sala",
+        "preco": "R$ 59",
+        "preco_num": 59.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/90805U267H",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/tapete-de-sala-varios-tamanhos/"
+      },
+      {
+        "nome": "kit 3 vasos espiral",
+        "preco": "R$ 25",
+        "preco_num": 24.79,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2qXMkA3Acf",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-3-vasos-decorativos-espiral-pretos/"
+      },
+      {
+        "nome": "espelho redondo",
+        "preco": "R$ 25",
+        "preco_num": 24.79,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/20yFkdsG4W",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/espelho-redondo-com-alca-de-couro-60cm/"
+      },
+      {
+        "nome": "planta pendente",
+        "preco": "R$ 31",
+        "preco_num": 30.62,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2BHfww5hyb",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/planta-pendente-artificial-com-vaso-trancado/"
+      },
+      {
+        "nome": "espelho orgânico",
+        "preco": "R$ 40",
+        "preco_num": 39.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1qepYKstPb",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bandeja-espelhada-organica-decorativa/"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-reels-b",
+    "tipo": "reels",
+    "tema": "utensílios de cozinha da Shopee",
+    "quando": "2027-01-01T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "utensílios de cozinha que facilitam a vida 🧅🔪\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-01-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-01-reels-b/capa.jpg",
+    "pasta_mac": "posts/115-reels-cozinha-shopee",
+    "produtos": [
+      {
+        "nome": "fatiador 16 em 1",
+        "preco": "R$ 29",
+        "preco_num": 28.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5qAyJh4PKz",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/fatiador-de-legumes-16-em-1-com-recipiente/"
+      },
+      {
+        "nome": "batedeira de mão",
+        "preco": "R$ 53",
+        "preco_num": 52.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8fV9gu6tDj",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/batedeira-de-mao-7-velocidades/"
+      },
+      {
+        "nome": "processador manual",
+        "preco": "R$ 20",
+        "preco_num": 20.5,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3g6TjjCJuX",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/processador-manual-de-alimentos-900ml/"
+      },
+      {
+        "nome": "ralador de alho",
+        "preco": "R$ 11",
+        "preco_num": 10.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3BAD8oEDvM",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/ralador-de-alho-multifuncional/"
+      },
+      {
+        "nome": "balança de cozinha",
+        "preco": "R$ 27",
+        "preco_num": 26.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4qIR7rqLhb",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/balanca-de-cozinha-digital-ate-10kg/"
+      }
+    ],
+    "teste_reels": false
   }
 ]
