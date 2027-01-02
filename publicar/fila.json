@@ -6139,7 +6139,7 @@
     "tipo": "carrossel",
     "tema": "sala aconchegante da Shopee",
     "quando": "2027-01-01T18:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "sala aconchegante gastando pouquinho 🛋️🤍\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "imagens": [
       "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-01-carrossel/01.jpg",
@@ -6191,14 +6191,17 @@
         "link": "https://s.shopee.com.br/1qepYKstPb",
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bandeja-espelhada-organica-decorativa/"
       }
-    ]
+    ],
+    "media_id": "18668898034016663",
+    "link": "https://www.instagram.com/p/DhrGmMHCVrU/",
+    "publicado_em": "2027-01-01T21:35-03:00"
   },
   {
     "id": "2027-01-01-reels-b",
     "tipo": "reels",
     "tema": "utensílios de cozinha da Shopee",
     "quando": "2027-01-01T20:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "utensílios de cozinha que facilitam a vida 🧅🔪\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-01-reels-b/reels.mp4",
     "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-01-reels-b/capa.jpg",
@@ -6245,6 +6248,9 @@
         "link_canal": "https://carolixas.github.io/robo-achadinhos/l/balanca-de-cozinha-digital-ate-10kg/"
       }
     ],
-    "teste_reels": false
+    "teste_reels": false,
+    "media_id": "18067682708807941",
+    "link": "https://www.instagram.com/reel/DhrGoHECPI8/",
+    "publicado_em": "2027-01-01T21:35-03:00"
   }
 ]
