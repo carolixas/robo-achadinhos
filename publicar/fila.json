@@ -6252,5 +6252,190 @@
     "media_id": "18067682708807941",
     "link": "https://www.instagram.com/reel/DhrGoHECPI8/",
     "publicado_em": "2027-01-01T21:35-03:00"
+  },
+  {
+    "id": "2027-01-02-reels-a",
+    "tipo": "reels",
+    "tema": "banheiro spa",
+    "quando": "2027-01-02T12:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "Dá pra deixar o banheiro com cara de spa gastando pouco.\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "pasta_mac": "posts/116-reels-banheiro-spa-shopee",
+    "produtos": [
+      {
+        "nome": "jogo de toalhas luxo",
+        "preco": "R$ 120",
+        "preco_num": 119.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1W20kSlWEI",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/jogo-de-toalhas-luxo-4-pecas-100-algodao/"
+      },
+      {
+        "nome": "kit acessórios dourado",
+        "preco": "R$ 66",
+        "preco_num": 65.8,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4B2lvj5wJy",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-acessorios-dourado-4-pecas-sem-furar/"
+      },
+      {
+        "nome": "kit tapete canelado",
+        "preco": "R$ 30",
+        "preco_num": 29.89,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4qISiaugqs",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/kit-tapete-canelado-3-pecas-varias-cores/"
+      },
+      {
+        "nome": "prateleira de banheiro",
+        "preco": "R$ 23",
+        "preco_num": 22.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3qPvWmBMPy",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/prateleira-de-banheiro-preta-sem-furar/"
+      },
+      {
+        "nome": "porta escova marmorizado",
+        "preco": "R$ 30",
+        "preco_num": 29.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/5LEjJqtEzF",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-escova-marmorizado-com-tampa-adesivo/"
+      },
+      {
+        "nome": "espelho lopazzi",
+        "preco": "R$ 79",
+        "preco_num": 79.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8VBl5gBulR",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/espelho-lopazzi-grande-vidro/"
+      }
+    ],
+    "teste_reels": false,
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-02-reels-a/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-02-reels-a/capa.jpg"
+  },
+  {
+    "id": "2027-01-02-carrossel",
+    "tipo": "carrossel",
+    "tema": "cantinho do café",
+    "quando": "2027-01-02T18:00:00-03:00",
+    "status": "aguardando",
+    "legenda": "Cantinho do café pra começar 2027 bem ☕\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "pasta_mac": "posts/117-carrossel-cantinho-do-cafe-shopee",
+    "produtos": [
+      {
+        "nome": "copo térmico de café",
+        "preco": "R$ 30",
+        "preco_num": 29.5,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7fce5znr6H",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/copo-termico-de-cafe-mostra-a-temperatura/"
+      },
+      {
+        "nome": "bandeja café na cama",
+        "preco": "R$ 22",
+        "preco_num": 22.0,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/80FUUaiaht",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/bandeja-cafe-na-cama-madeira-com-pezinho/"
+      },
+      {
+        "nome": "chaleira elétrica de vidro",
+        "preco": "R$ 67",
+        "preco_num": 66.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/qmJxQnboW",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/chaleira-eletrica-de-vidro-1-8-l/"
+      },
+      {
+        "nome": "potes cantinho do café",
+        "preco": "R$ 35",
+        "preco_num": 34.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2BHhXrnGfx",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/potes-cantinho-do-cafe-3-potes-cartela/"
+      },
+      {
+        "nome": "porta cápsulas gaveteiro",
+        "preco": "R$ 33",
+        "preco_num": 33.38,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/2gDy8m3Ib5",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/porta-capsulas-gaveteiro-cabe-a-cafeteira-em-cima/"
+      },
+      {
+        "nome": "suporte de xícaras",
+        "preco": "R$ 13",
+        "preco_num": 12.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/1DCxsduyU",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/suporte-de-xicaras-6-ganchos-sem-furar/"
+      }
+    ],
+    "teste_reels": false,
+    "imagens": [
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-02-carrossel/01.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-02-carrossel/02.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-02-carrossel/03.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-02-carrossel/04.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-02-carrossel/05.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-02-carrossel/06.jpg",
+      "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-02-carrossel/07.jpg"
+    ]
+  },
+  {
+    "id": "2027-01-02-reels-b",
+    "tipo": "reels",
+    "tema": "penteadeira organizada",
+    "quando": "2027-01-02T20:30:00-03:00",
+    "status": "aguardando",
+    "legenda": "Penteadeira organizada que parece de loja.\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
+    "pasta_mac": "posts/118-reels-penteadeira-organizada-shopee",
+    "produtos": [
+      {
+        "nome": "organizador giratório",
+        "preco": "R$ 44",
+        "preco_num": 43.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6VQgi2Vv4X",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/organizador-giratorio-2-ou-3-andares/"
+      },
+      {
+        "nome": "necessaire de couro",
+        "preco": "R$ 16",
+        "preco_num": 15.66,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/3Vn58WhL9j",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/necessaire-de-couro-abre-por-inteiro/"
+      },
+      {
+        "nome": "luminária dourada",
+        "preco": "R$ 34",
+        "preco_num": 33.89,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/8AYuh1NGRY",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/luminaria-dourada-recarregavel-touch/"
+      },
+      {
+        "nome": "espelho redondo lapidado",
+        "preco": "R$ 34",
+        "preco_num": 33.9,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/AAJz4k5ZNr",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/espelho-redondo-lapidado-60-cm/"
+      },
+      {
+        "nome": "organizador diamante",
+        "preco": "R$ 22",
+        "preco_num": 21.99,
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/4LMC83eASu",
+        "link_canal": "https://carolixas.github.io/robo-achadinhos/l/organizador-diamante-acrilico-2-andares/"
+      }
+    ],
+    "teste_reels": false,
+    "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-02-reels-b/reels.mp4",
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-02-reels-b/capa.jpg"
   }
 ]
