@@ -6258,7 +6258,7 @@
     "tipo": "reels",
     "tema": "banheiro spa",
     "quando": "2027-01-02T12:30:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "legenda": "Dá pra deixar o banheiro com cara de spa gastando pouco.\n\ncomenta QUERO pra receber todos os links 🤌🏻😮‍💨",
     "pasta_mac": "posts/116-reels-banheiro-spa-shopee",
     "produtos": [
@@ -6313,7 +6313,10 @@
     ],
     "teste_reels": false,
     "video": "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-02-reels-a/reels.mp4",
-    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-02-reels-a/capa.jpg"
+    "capa": "https://carolixas.github.io/robo-achadinhos/m/posts/2027-01-02-reels-a/capa.jpg",
+    "media_id": "17918705511569447",
+    "link": "https://www.instagram.com/reel/DhstAaIhNfd/",
+    "publicado_em": "2027-01-02T12:30-03:00"
   },
   {
     "id": "2027-01-02-carrossel",
